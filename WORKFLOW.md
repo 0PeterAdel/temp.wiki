@@ -1,22 +1,21 @@
 # System Workflow
 
-> **Page ID:** `WORKFLOW` · **Type:** Guide / working page · **Phase:** Design now  
-> **Status:** Not Started — scaffold; proposed role assignment only.
+> **Page ID:** `WORKFLOW` · **Type:** Working page · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
 | Responsibility | Role |
 |---|---|
-| Owner | AI Engineer & Research Lead |
-| Contributors | Backend Engineer (Data & Persistence Owner), UI/UX Designer & Mobile (Design Owner), Cybersecurity & Backend Engineer (Security Owner), Frontend Engineer (Frontend Owner) |
-| Reviewer | Technical Lead / Software Architect |
-| Last reviewed / role confirmation | TBD — confirm during team assignment |
-
-> **Objective:** Explain the conceptual task lifecycle end to end with realistic paths and explicit uncertainty.
+| Owner | BL — Backend Lead |
+| Contributors | AI, BE |
+| Reviewer | FE — Frontend Engineer (Frontend Owner) |
+| Actual assignment / review | TBD in Jira; confirm different people |
 
 ## How to complete this page
 
 Write in English. Replace prompts with actual findings; keep unresolved questions visible. Use short paragraphs, tables and diagrams only when they improve understanding. Label evidence, assumptions and proposals separately.
 
 ## Normal flow
+
+**Responsible role:** BL · **Reviewer:** FE. Confirm actual assignment in Jira.
 
 **Required work:** Walk through one use case from creation to completion and experience; reference components by stable ID.
 
@@ -26,6 +25,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Non-linear flow
 
+**Responsible role:** AI · **Reviewer:** FE. Confirm actual assignment in Jira.
+
 **Required work:** Explain clarification, denied permissions, failure, replanning and recovery branches.
 
 **Expected output / writing format:** Trigger / branch / decision authority / re-entry or stop.
@@ -34,6 +35,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## State & authority
 
+**Responsible role:** BE · **Reviewer:** FE. Confirm actual assignment in Jira.
+
 **Required work:** Identify which component owns each important lifecycle decision and distinguish attempt success from completion.
 
 **Expected output / writing format:** State / allowed transition / responsible component / evidence.
@@ -41,6 +44,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 **Working content:** _To be developed by the owner and contributors._
 
 ## Cross-layer contracts
+
+**Responsible role:** BE · **Reviewer:** FE. Confirm actual assignment in Jira.
 
 **Required work:** List information exchanged at boundaries without inventing final schemas.
 
@@ -57,4 +62,18 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Related pages
 
-[System Design](DESIGN) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
+[System Design](Home#02--system-design) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
+
+## Review record
+
+| Version | Actual reviewer | Outcome | Changes / evidence |
+|---|---|---|---|
+| v0.1 | TBD | Not reviewed | TBD |
+
+## Required final output
+
+**Accountable:** BL · **Contributors:** AI, BE · **Review:** FE.
+
+Lifecycle activity diagram and transition table; include failure, recovery, escalation, stop and shared-component invocation.
+
+Acceptance: evidence-backed claims, clear unresolved items, consistency with affected pages, and independent review record.

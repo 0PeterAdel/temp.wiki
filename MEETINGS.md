@@ -1,22 +1,21 @@
 # Meeting Notes
 
-> **Page ID:** `MEETINGS` · **Type:** Guide / working page · **Phase:** Design now  
-> **Status:** Not Started — scaffold; proposed role assignment only.
+> **Page ID:** `MEETINGS` · **Type:** Working page · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
 | Responsibility | Role |
 |---|---|
-| Owner | Scrum Master |
-| Contributors | Technical Lead / Software Architect, Backend Lead, Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner), Frontend Engineer (Frontend Owner), UI/UX Designer & Mobile (Design Owner) |
-| Reviewer | Product Owner |
-| Last reviewed / role confirmation | TBD — confirm during team assignment |
-
-> **Objective:** Preserve concise discussion outcomes, not transcripts or replicated Jira tasks.
+| Owner | SM — Scrum Master |
+| Contributors | BE, FE |
+| Reviewer | PO — Product Owner |
+| Actual assignment / review | TBD in Jira; confirm different people |
 
 ## How to complete this page
 
 Write in English. Replace prompts with actual findings; keep unresolved questions visible. Use short paragraphs, tables and diagrams only when they improve understanding. Label evidence, assumptions and proposals separately.
 
 ## Meeting record
+
+**Responsible role:** SM · **Reviewer:** PO. Confirm actual assignment in Jira.
 
 **Required work:** Write date, participants by role, purpose and main insights.
 
@@ -26,6 +25,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Decisions & questions
 
+**Responsible role:** BE · **Reviewer:** PO. Confirm actual assignment in Jira.
+
 **Required work:** Link canonical question or decision records; do not claim agreement without confirmation.
 
 **Expected output / writing format:** Topic / outcome / record link.
@@ -33,6 +34,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 **Working content:** _To be developed by the owner and contributors._
 
 ## Follow-up
+
+**Responsible role:** FE · **Reviewer:** PO. Confirm actual assignment in Jira.
 
 **Required work:** Record action owners by role and link Jira if created.
 
@@ -49,4 +52,18 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Related pages
 
-[Team & Project Records](TEAM) · [Shift Core — Home](Home)
+[Team & Project Records](Home#06--team--governance) · [Shift Core — Home](Home)
+
+## Review record
+
+| Version | Actual reviewer | Outcome | Changes / evidence |
+|---|---|---|---|
+| v0.1 | TBD | Not reviewed | TBD |
+
+## Required final output
+
+**Accountable:** SM · **Contributors:** BE, FE · **Review:** PO.
+
+Meeting record: attendees, key discussions, decisions, follow-up links; Jira owns task state.
+
+Acceptance: evidence-backed claims, clear unresolved items, consistency with affected pages, and independent review record.

@@ -1,22 +1,21 @@
 # Testing Strategy
 
-> **Page ID:** `TESTSTRAT` · **Type:** Guide / working page · **Phase:** Design now — develop in parallel  
-> **Status:** Not Started — scaffold; proposed role assignment only.
+> **Page ID:** `TESTSTRAT` · **Type:** Working page · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
 | Responsibility | Role |
 |---|---|
-| Owner | Backend Engineer (Data & Persistence Owner) |
-| Contributors | Backend Lead, AI Engineer & Research Lead, DevOps Engineer (Infrastructure Owner), Frontend Engineer (Frontend Owner), UI/UX Designer & Mobile (Design Owner) |
-| Reviewer | Cybersecurity & Backend Engineer (Security Owner) |
-| Last reviewed / role confirmation | TBD — confirm during team assignment |
-
-> **Objective:** Define how the team will test Shift Core itself; distinguish this from in-product task verification.
+| Owner | BL — Backend Lead |
+| Contributors | BE, DO, FE, SEC |
+| Reviewer | AI — AI Engineer & Research Lead |
+| Actual assignment / review | TBD in Jira; confirm different people |
 
 ## How to complete this page
 
 Write in English. Replace prompts with actual findings; keep unresolved questions visible. Use short paragraphs, tables and diagrams only when they improve understanding. Label evidence, assumptions and proposals separately.
 
 ## Test levels
+
+**Responsible role:** BL · **Reviewer:** AI. Confirm actual assignment in Jira.
 
 **Required work:** Explain unit, integration, end-to-end and adversarial testing needs.
 
@@ -26,6 +25,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Acceptance coverage
 
+**Responsible role:** BE · **Reviewer:** AI. Confirm actual assignment in Jira.
+
 **Required work:** Map product requirements and failure paths to observable checks.
 
 **Expected output / writing format:** Requirement / test / expected outcome / evidence.
@@ -33,6 +34,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 **Working content:** _To be developed by the owner and contributors._
 
 ## Independence & quality
+
+**Responsible role:** DO · **Reviewer:** AI. Confirm actual assignment in Jira.
 
 **Required work:** Assign independent review for critical cases, avoid self-approval and discuss reproducibility.
 
@@ -49,4 +52,18 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Related pages
 
-[Testing & Evaluation](TEST) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
+[Testing & Evaluation](Home#05--testing--evaluation) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
+
+## Review record
+
+| Version | Actual reviewer | Outcome | Changes / evidence |
+|---|---|---|---|
+| v0.1 | TBD | Not reviewed | TBD |
+
+## Required final output
+
+**Accountable:** BL · **Contributors:** BE, DO, FE, SEC · **Review:** AI.
+
+Unit, integration, end-to-end and security test strategy; requirement-to-test matrix.
+
+Acceptance: evidence-backed claims, clear unresolved items, consistency with affected pages, and independent review record.

@@ -1,22 +1,21 @@
 # Technology Stack
 
-> **Page ID:** `STACK` · **Type:** Guide / working page · **Phase:** Later — after constraints known  
-> **Status:** Not Started — scaffold; proposed role assignment only.
+> **Page ID:** `STACK` · **Type:** Working page · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
 | Responsibility | Role |
 |---|---|
-| Owner | Technical Lead / Software Architect |
-| Contributors | AI Engineer & Research Lead, Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner), Frontend Engineer (Frontend Owner) |
-| Reviewer | DevOps Engineer (Infrastructure Owner) |
-| Last reviewed / role confirmation | TBD — confirm during team assignment |
-
-> **Objective:** Choose technologies using actual requirements, team capacity and evaluation evidence.
+| Owner | TL — Technical Lead / Software Architect |
+| Contributors | AI, BE, DO |
+| Reviewer | SEC — Cybersecurity & Backend Engineer (Security Owner) |
+| Actual assignment / review | TBD in Jira; confirm different people |
 
 ## How to complete this page
 
 Write in English. Replace prompts with actual findings; keep unresolved questions visible. Use short paragraphs, tables and diagrams only when they improve understanding. Label evidence, assumptions and proposals separately.
 
 ## Constraints
+
+**Responsible role:** TL · **Reviewer:** SEC. Confirm actual assignment in Jira.
 
 **Required work:** Record team skill, hosting, budget, portability and security requirements.
 
@@ -26,6 +25,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Candidates
 
+**Responsible role:** AI · **Reviewer:** SEC. Confirm actual assignment in Jira.
+
 **Required work:** Compare frameworks, data stores and runtime providers against the same criteria; avoid selecting from fashion.
 
 **Expected output / writing format:** Area / options / criteria / evidence / limitations.
@@ -33,6 +34,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 **Working content:** _To be developed by the owner and contributors._
 
 ## Selection
+
+**Responsible role:** BE · **Reviewer:** SEC. Confirm actual assignment in Jira.
 
 **Required work:** Record scoped recommendation and decision status; link approved ADRs.
 
@@ -49,4 +52,18 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Related pages
 
-[Development](DEVELOP) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
+[Development](Home#04--development) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
+
+## Review record
+
+| Version | Actual reviewer | Outcome | Changes / evidence |
+|---|---|---|---|
+| v0.1 | TBD | Not reviewed | TBD |
+
+## Required final output
+
+**Accountable:** TL · **Contributors:** AI, BE, DO · **Review:** SEC.
+
+Technology selection matrix: alternatives, constraints, cost, compatibility, evidence and rationale.
+
+Acceptance: evidence-backed claims, clear unresolved items, consistency with affected pages, and independent review record.

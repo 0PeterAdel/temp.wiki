@@ -1,22 +1,21 @@
 # Technical Architecture
 
-> **Page ID:** `TECHARCH` · **Type:** Guide / working page · **Phase:** Later — after relevant concept review  
-> **Status:** Not Started — scaffold; proposed role assignment only.
+> **Page ID:** `TECHARCH` · **Type:** Working page · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
 | Responsibility | Role |
 |---|---|
-| Owner | Technical Lead / Software Architect |
-| Contributors | AI Engineer & Research Lead, Backend Engineer (Data & Persistence Owner), DevOps Engineer (Infrastructure Owner), Frontend Engineer (Frontend Owner) |
-| Reviewer | Cybersecurity & Backend Engineer (Security Owner) |
-| Last reviewed / role confirmation | TBD — confirm during team assignment |
-
-> **Objective:** Translate agreed conceptual design into technical modules and interfaces; no speculative implementation claims.
+| Owner | TL — Technical Lead / Software Architect |
+| Contributors | AI, BE, DO |
+| Reviewer | SEC — Cybersecurity & Backend Engineer (Security Owner) |
+| Actual assignment / review | TBD in Jira; confirm different people |
 
 ## How to complete this page
 
 Write in English. Replace prompts with actual findings; keep unresolved questions visible. Use short paragraphs, tables and diagrams only when they improve understanding. Label evidence, assumptions and proposals separately.
 
 ## Component mapping
+
+**Responsible role:** TL · **Reviewer:** SEC. Confirm actual assignment in Jira.
 
 **Required work:** Map agreed conceptual components to proposed implementation modules; a layer does not automatically mean a service.
 
@@ -26,6 +25,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Technical contracts
 
+**Responsible role:** AI · **Reviewer:** SEC. Confirm actual assignment in Jira.
+
 **Required work:** Define interface requirements, errors, versioning and authority; link canonical specs in the real repository.
 
 **Expected output / writing format:** Producer / consumer / contract / error semantics / link.
@@ -33,6 +34,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 **Working content:** _To be developed by the owner and contributors._
 
 ## Integration design
+
+**Responsible role:** BE · **Reviewer:** SEC. Confirm actual assignment in Jira.
 
 **Required work:** Outline interaction topology, persistence boundaries and integration risks.
 
@@ -49,4 +52,18 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Related pages
 
-[Development](DEVELOP) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
+[Development](Home#04--development) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
+
+## Review record
+
+| Version | Actual reviewer | Outcome | Changes / evidence |
+|---|---|---|---|
+| v0.1 | TBD | Not reviewed | TBD |
+
+## Required final output
+
+**Accountable:** TL · **Contributors:** AI, BE, DO · **Review:** SEC.
+
+Technical component architecture, conceptual interface catalog and class diagram; distinguish proposed from agreed contracts.
+
+Acceptance: evidence-backed claims, clear unresolved items, consistency with affected pages, and independent review record.

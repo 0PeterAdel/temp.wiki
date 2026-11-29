@@ -1,22 +1,21 @@
 # Use Cases & Scenarios
 
-> **Page ID:** `USECASES` · **Type:** Guide / working page · **Phase:** Design now  
-> **Status:** Not Started — scaffold; proposed role assignment only.
+> **Page ID:** `USECASES` · **Type:** Working page · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
 | Responsibility | Role |
 |---|---|
-| Owner | UI/UX Designer & Mobile (Design Owner) |
-| Contributors | Product Owner, AI Engineer & Research Lead, Backend Engineer (Data & Persistence Owner) |
-| Reviewer | Frontend Engineer (Frontend Owner) |
-| Last reviewed / role confirmation | TBD — confirm during team assignment |
-
-> **Objective:** Provide shared concrete scenarios against which the team can reason about each component.
+| Owner | UX — UI/UX Designer & Mobile (Design Owner) |
+| Contributors | FE, BE |
+| Reviewer | PO — Product Owner |
+| Actual assignment / review | TBD in Jira; confirm different people |
 
 ## How to complete this page
 
 Write in English. Replace prompts with actual findings; keep unresolved questions visible. Use short paragraphs, tables and diagrams only when they improve understanding. Label evidence, assumptions and proposals separately.
 
 ## Actors & goals
+
+**Responsible role:** UX · **Reviewer:** PO. Confirm actual assignment in Jira.
 
 **Required work:** Identify the users, external agents and other actors; distinguish their goals from platform responsibilities.
 
@@ -26,6 +25,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Normal journeys
 
+**Responsible role:** FE · **Reviewer:** PO. Confirm actual assignment in Jira.
+
 **Required work:** Write at least two contrasting candidate tasks with inputs, expected outcomes and lifecycle behavior.
 
 **Expected output / writing format:** Scenario ID / actor / preconditions / steps / expected result.
@@ -34,6 +35,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Alternative & failure journeys
 
+**Responsible role:** BE · **Reviewer:** PO. Confirm actual assignment in Jira.
+
 **Required work:** Show ambiguity, blocked permissions, failed execution and failed verification without assuming all are implemented.
 
 **Expected output / writing format:** Trigger / expected behavior / responsible component.
@@ -41,6 +44,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 **Working content:** _To be developed by the owner and contributors._
 
 ## Scenario coverage
+
+**Responsible role:** BE · **Reviewer:** PO. Confirm actual assignment in Jira.
 
 **Required work:** Map scenarios to requirements and architecture questions.
 
@@ -57,4 +62,18 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Related pages
 
-[Project](PROJECT) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
+[Project](Home#01--project) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
+
+## Review record
+
+| Version | Actual reviewer | Outcome | Changes / evidence |
+|---|---|---|---|
+| v0.1 | TBD | Not reviewed | TBD |
+
+## Required final output
+
+**Accountable:** UX · **Contributors:** FE, BE · **Review:** PO.
+
+Actor/use-case diagram and normal, alternative and failure scenario catalog.
+
+Acceptance: evidence-backed claims, clear unresolved items, consistency with affected pages, and independent review record.

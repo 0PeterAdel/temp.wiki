@@ -1,22 +1,21 @@
-# Architecture Overview
+# System Architecture
 
-> **Page ID:** `ARCH` · **Type:** Guide / working page · **Phase:** Design now  
-> **Status:** Not Started — scaffold; proposed role assignment only.
+> **Page ID:** `ARCH` · **Type:** Working page · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
 | Responsibility | Role |
 |---|---|
-| Owner | Technical Lead / Software Architect |
-| Contributors | Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner), DevOps Engineer (Infrastructure Owner), Frontend Engineer (Frontend Owner), UI/UX Designer & Mobile (Design Owner) |
-| Reviewer | AI Engineer & Research Lead |
-| Last reviewed / role confirmation | TBD — confirm during team assignment |
-
-> **Objective:** Maintain the single conceptual map of current components and their boundaries; this map defines the displayed lifecycle order.
+| Owner | TL — Technical Lead / Software Architect |
+| Contributors | AI, DO, SEC |
+| Reviewer | BE — Backend Engineer (Data & Persistence Owner) |
+| Actual assignment / review | TBD in Jira; confirm different people |
 
 ## How to complete this page
 
 Write in English. Replace prompts with actual findings; keep unresolved questions visible. Use short paragraphs, tables and diagrams only when they improve understanding. Label evidence, assumptions and proposals separately.
 
 ## System context
+
+**Responsible role:** TL · **Reviewer:** BE. Confirm actual assignment in Jira.
 
 **Required work:** Draw users, Shift Core and external systems; identify trust and responsibility boundaries.
 
@@ -26,6 +25,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Component map
 
+**Responsible role:** AI · **Reviewer:** BE. Confirm actual assignment in Jira.
+
 **Required work:** Describe runtime layers, shared services and cross-system concerns; show stable IDs and current order without claiming approval.
 
 **Expected output / writing format:** Component ID / name / role / inputs / outputs / status.
@@ -33,6 +34,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 **Working content:** _To be developed by the owner and contributors._
 
 ## Interactions
+
+**Responsible role:** DO · **Reviewer:** BE. Confirm actual assignment in Jira.
 
 **Required work:** Draw control and information flows including non-linear callbacks; explain shared services do not automatically become stages.
 
@@ -42,6 +45,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Design principles
 
+**Responsible role:** SEC · **Reviewer:** BE. Confirm actual assignment in Jira.
+
 **Required work:** Identify separation of concerns, authority, evidence and experience principles; mark open or agreed.
 
 **Expected output / writing format:** Principle / rationale / source decision.
@@ -49,6 +54,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 **Working content:** _To be developed by the owner and contributors._
 
 ## Change impact
+
+**Responsible role:** SEC · **Reviewer:** BE. Confirm actual assignment in Jira.
 
 **Required work:** For each proposed split, merge or move, record affected components and links.
 
@@ -65,7 +72,7 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Related pages
 
-[System Design](DESIGN) · [Shift Core — Home](Home)
+[System Design](Home#02--system-design) · [Shift Core — Home](Home)
 
 ## Candidate lifecycle map (editable, not approved)
 
@@ -83,4 +90,18 @@ flowchart LR
 
 The diagram is a starting illustration based on the supplied nine-component list; transitions and authority require review. Recovery is conditional, not an inevitable step. Update this map when components move, merge or split.
 
-[Runtime Layers](LAYERS) · [Shared Components](SHARED) · [Cross-System Design](CROSS)
+[Runtime Layers](Home#runtime-layers) · [Shared Components](Home#shared-components) · [Cross-System Design](Home#cross-system-design)
+
+## Review record
+
+| Version | Actual reviewer | Outcome | Changes / evidence |
+|---|---|---|---|
+| v0.1 | TBD | Not reviewed | TBD |
+
+## Required final output
+
+**Accountable:** TL · **Contributors:** AI, DO, SEC · **Review:** BE.
+
+System context and component diagrams, responsibility map, candidate handoffs and authority.
+
+Acceptance: evidence-backed claims, clear unresolved items, consistency with affected pages, and independent review record.

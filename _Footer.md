@@ -1,1 +1,1 @@
-Shift Core · Living design workspace · Scaffold v1.0 · See Home for editing rules.
+Shift Core · Master Wiki v2.0 · [Home](Home) · [Ways of Working](WAYS) · [Design Blockers](QUESTIONS)

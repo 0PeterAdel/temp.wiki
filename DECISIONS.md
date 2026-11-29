@@ -1,16 +1,13 @@
-# Decision Log
+# Architecture Decision Log
 
-> **Page ID:** `DECISIONS` · **Type:** Guide / working page · **Phase:** Design now  
-> **Status:** Not Started — scaffold; proposed role assignment only.
+> **Page ID:** `DECISIONS` · **Type:** Working page · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
 | Responsibility | Role |
 |---|---|
-| Owner | Technical Lead / Software Architect |
-| Contributors | Product Owner, AI Engineer & Research Lead, Backend Engineer (Data & Persistence Owner), DevOps Engineer (Infrastructure Owner), Frontend Engineer (Frontend Owner), UI/UX Designer & Mobile (Design Owner) |
-| Reviewer | Cybersecurity & Backend Engineer (Security Owner) |
-| Last reviewed / role confirmation | TBD — confirm during team assignment |
-
-> **Objective:** Record material design decisions with accountable authority, rationale, evidence and affected components.
+| Owner | TL — Technical Lead / Software Architect |
+| Contributors | AI, BE, DO |
+| Reviewer | SEC — Cybersecurity & Backend Engineer (Security Owner) |
+| Actual assignment / review | TBD in Jira; confirm different people |
 
 ## How to complete this page
 
@@ -49,8 +46,40 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Related pages
 
-[Research & Decisions](RESEARCH) · [Shift Core — Home](Home)
+[Research & Decisions](Home#03--research--decisions) · [Shift Core — Home](Home)
 
 ## Starter decision (example, OPEN)
 
-[Example Decision Record — Execution Boundary](DEC-EXAMPLE) — no approval recorded.
+[Example Decision Record — Execution Boundary](DECISIONS#dec-example) — no approval recorded.
+
+## Review record
+
+| Version | Actual reviewer | Outcome | Changes / evidence |
+|---|---|---|---|
+| v0.1 | TBD | Not reviewed | TBD |
+
+## DEC-EXAMPLE
+
+**Illustrative decision; not accepted.**
+
+### Context
+The execution responsibility boundary is a candidate question raised in the source discussion.
+
+### Decision question
+Which responsibilities should Shift Core own versus delegate to external agents or runtimes?
+
+### Alternatives to evaluate
+| Candidate | What to compare | Evidence |
+|---|---|---|
+| Agent-led | Scope of platform control, permissions and reporting | TBD |
+| Runtime-led | Control interface, isolation, state and integration cost | TBD |
+| Hybrid orchestration | Delegation boundaries, evidence and failure behavior | TBD |
+
+### Decision
+Pending investigation and review. No option is selected.
+
+### Consequences
+Potential effects on [Task Execution](EXEC) · [Task Preparation](PREP) · [Security & Trust](TRUST) · [Verification & Evaluation](VERIFY).
+
+### References
+[Example Research Note — Agent vs Runtime](LIBRARY#rq-exec-001) · [Execution Model & Boundaries](EXEC-MODEL).

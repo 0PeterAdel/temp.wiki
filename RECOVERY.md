@@ -1,16 +1,13 @@
 # Repair & Recovery
 
-> **Page ID:** `RECOVERY` · **Type:** Component workspace · **Phase:** Design now  
-> **Status:** Not Started — scaffold; proposed role assignment only.
+> **Page ID:** `RECOVERY` · **Type:** Component design workspace · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
 | Responsibility | Role |
 |---|---|
-| Owner | Backend Lead |
-| Contributors | Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner), DevOps Engineer (Infrastructure Owner) |
-| Reviewer | AI Engineer & Research Lead |
-| Last reviewed / role confirmation | TBD — confirm during team assignment |
-
-[Runtime Layers](LAYERS) · [Architecture Overview](ARCH)
+| Owner | BE — Backend Engineer (Data & Persistence Owner) |
+| Contributors | AI, SEC, UX |
+| Reviewer | TL — Technical Lead / Software Architect |
+| Actual assignment / review | TBD in Jira; confirm different people |
 
 ## Overview & current understanding
 
@@ -32,14 +29,14 @@ Describe the normal input → behavior → output flow; include ambiguous, denie
 
 ## Elements & ownership
 
-One page per substantial element. The component owner coordinates; element owners write their page and reviewers check it. Listed contributors are suggestions, and other disciplines may join research. Reviewers must not co-author the material they independently review. Split, merge or move elements when the design requires it.
+The component owner integrates the design. Eight substantial elements retain independent pages; all other elements are canonical sections. Confirm actual assignees in Jira, and never let a co-author independently approve the same work.
 
-| Element | Owner | Contributors | Reviewer | Expected design output |
+| Element | Owner | Contributors | Reviewer | Expected output fields |
 |---|---|---|---|---|
-| [Failure Diagnosis](RECOVERY-DIAGNOSIS) | AI Engineer & Research Lead | Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner) | Technical Lead / Software Architect | Failure / evidence / suspected cause / confidence / next action |
-| [Repair Strategies](RECOVERY-STRATEGY) | Backend Lead | Backend Engineer (Data & Persistence Owner) | AI Engineer & Research Lead | Failure class / repair option / impact / recheck |
-| [Recovery Limits](RECOVERY-LIMITS) | Cybersecurity & Backend Engineer (Security Owner) | AI Engineer & Research Lead, DevOps Engineer (Infrastructure Owner) | Technical Lead / Software Architect | Limit / trigger / stop behavior / authority |
-| [Escalation & Human Decisions](RECOVERY-ESCALATION) | UI/UX Designer & Mobile (Design Owner) | AI Engineer & Research Lead, Frontend Engineer (Frontend Owner), Cybersecurity & Backend Engineer (Security Owner) | Technical Lead / Software Architect | Trigger / recipient / evidence / options / resulting state |
+| [Failure Diagnosis](RECOVERY#recovery-diagnosis) | AI | BE | TL | Failure / evidence / suspected cause / confidence / next action |
+| [Repair Strategies](RECOVERY#recovery-strategy) | BL | BE, SEC | AI | Failure class / repair option / impact / recheck |
+| [Recovery Limits](RECOVERY#recovery-limits) | SEC | DO | TL | Limit / trigger / stop behavior / authority |
+| [Escalation & Human Decisions](RECOVERY#recovery-escalation) | UX | AI, FE | TL | Trigger / recipient / evidence / options / resulting state |
 
 ## Expected component outputs
 
@@ -48,16 +45,16 @@ One page per substantial element. The component owner coordinates; element owner
 - Element deliverables integrated into a consistent model; unresolved cross-element conflicts visible.
 - Material questions and their impact, linked research and decisions; no silent assumptions.
 
-## Open questions / blockers
+## Open questions & decision blocks
 
 The following are starter prompts, not confirmed blockers. The owner must classify them after discussion. Detailed question records live in the element pages.
 
 | Question | Impact / affected element | Classification | Source |
 |---|---|---|---|
-| How do we distinguish a faulty result from a faulty verifier? | Failure Diagnosis | To triage | [Question & work](RECOVERY-DIAGNOSIS) |
-| When is replanning necessary instead of repairing a step? | Repair Strategies | To triage | [Question & work](RECOVERY-STRATEGY) |
-| Which events require immediate stop rather than retry? | Recovery Limits | To triage | [Question & work](RECOVERY-LIMITS) |
-| When must a human authorize a new recovery scope? | Escalation & Human Decisions | To triage | [Question & work](RECOVERY-ESCALATION) |
+| How do we distinguish a faulty result from a faulty verifier? | Failure Diagnosis | To triage | [Question & work](RECOVERY#recovery-diagnosis) |
+| When is replanning necessary instead of repairing a step? | Repair Strategies | To triage | [Question & work](RECOVERY#recovery-strategy) |
+| Which events require immediate stop rather than retry? | Recovery Limits | To triage | [Question & work](RECOVERY#recovery-limits) |
+| When must a human authorize a new recovery scope? | Escalation & Human Decisions | To triage | [Question & work](RECOVERY#recovery-escalation) |
 
 ## Dependencies & shared responsibilities
 
@@ -71,9 +68,9 @@ Link investigation notes and material decisions; write their effect on this comp
 
 [Open Questions](QUESTIONS) · [Research Library](LIBRARY) · [Decision Log](DECISIONS)
 
-## Implementation & Jira (later)
+## Jira work & implementation handoff
 
-Only fill this when a relevant design slice is agreed and the scope is clear. Use the [Work Package & Jira Template](T-JIRA); Jira owns delivery status.
+Track design and research now; implementation requires an agreed design slice. Use the [Work Package & Jira Template](WAYS#t-jira); Jira owns delivery status.
 
 | Work package | Design reference | Expected outcome | Dependencies | Jira link |
 |---|---|---|---|---|
@@ -91,3 +88,383 @@ Only fill this when a relevant design slice is agreed and the scope is clear. Us
 | Date / version | Change | Reason / decision link | Impact |
 |---|---|---|---|
 | Initial scaffold | Candidate elements and questions | Source discussion; not approved design | Review with team |
+
+## Responsibilities, boundaries & handoff review
+
+Record allowed authority, excluded responsibilities, input and output schemas at a conceptual level, source and destination, invalid/missing inputs, failure paths, and affected requirements. Draw a normal and alternative workflow; reconcile with [System Workflow](WORKFLOW) and [End-to-End Scenarios](SCENARIOS).
+
+## Element workspaces
+
+### RECOVERY-DIAGNOSIS
+
+**Failure Diagnosis** · **Owner:** AI · **Contributors:** BE · **Reviewer:** TL · **Status:** Not Started
+
+#### Objective
+
+Explore how failures can be classified without inventing root causes.
+
+#### Required work & writing guidance
+
+##### 1. Distinguish evidence, hypotheses and confirmed causes
+
+**Responsible role:** AI · **Reviewer:** TL
+
+Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
+
+_Working content: TBD._
+
+##### 2. Identify execution versus verification failure
+
+**Responsible role:** BE · **Reviewer:** TL
+
+Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
+
+_Working content: TBD._
+
+##### 3. Map uncertainty to next investigation
+
+**Responsible role:** BE · **Reviewer:** TL
+
+Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
+
+_Working content: TBD._
+
+#### Current understanding & proposed design
+
+Write a concise conceptual model in your own words. Include purpose, inputs, outputs, responsibilities, boundaries and what happens when the expected input is missing or invalid. Compare alternatives when the choice matters.
+
+#### Example scenario
+
+**Starter case:** A check fails because its test environment is unavailable.
+
+Describe input, expected behavior, result and what happens in a failure or ambiguous variant. This is a design exercise, not an implemented test result.
+
+#### Expected deliverables — output format
+
+Complete the following tailored table as part of this page. Add a diagram or short scenario when it makes the explanation clearer.
+
+| Failure | evidence | suspected cause | confidence | next action |
+| --- | --- | --- | --- | --- |
+| TBD | TBD | TBD | TBD | TBD |
+
+- A clear answer to the objective and a coherent proposed model.
+- The completed table with at least one meaningful scenario; no invented implementation details.
+- An explicit list of assumptions, uncertainties and material decisions.
+
+#### Open questions
+
+| ID | Question | Impact / what it blocks | Classification | Research |
+|---|---|---|---|---|
+| `RECOVERY-DIAGNOSIS-Q01` | How do we distinguish a faulty result from a faulty verifier? | Assess during exploration | To triage | Create only if deeper investigation is needed |
+
+#### Research & decisions
+
+Link evidence, alternatives and rationale; indicate whether a recommendation is proposed or agreed. See [Research Library](LIBRARY) and [Decision Log](DECISIONS).
+
+#### Review criteria
+
+- [ ] Each required-work section has a clear answer or an explicit unresolved question.
+- [ ] The output table addresses all named fields and the example is understandable.
+- [ ] Boundaries match the parent component, and affected specialists are consulted.
+- [ ] Claims are evidence-backed; unknowns and design choices are marked.
+- [ ] The reviewer is a different person from the owner, and review scope is recorded.
+
+#### Jira work & implementation handoff
+
+Track scoped design/research work now in Jira; implementation requires an agreed design slice. Use [Work Package & Jira Template](WAYS#t-jira). No Jira tickets created.
+
+#### Design changes
+
+Record meaningful revisions here with date, reason and affected decisions; preserve superseded rationale.
+
+#### Decision block
+
+If the originating question blocks a deliverable, record its ID, affected scope, owner, research/evidence link, Jira dependency, decision and unblock criteria in [Open Questions & Design Blockers](QUESTIONS). Do not mark starter questions as confirmed blockers without triage.
+
+#### Review record
+
+| Version | Actual reviewer | Outcome | Changes / evidence |
+|---|---|---|---|
+| v0.1 | TBD | Not reviewed | TBD |
+
+### RECOVERY-STRATEGY
+
+**Repair Strategies** · **Owner:** BL · **Contributors:** BE, SEC · **Reviewer:** AI · **Status:** Not Started
+
+#### Objective
+
+Compare targeted repair, retry and replanning.
+
+#### Required work & writing guidance
+
+##### 1. Define repair scope and affected requirements
+
+**Responsible role:** BL · **Reviewer:** AI
+
+Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
+
+_Working content: TBD._
+
+##### 2. Compare local versus full retry
+
+**Responsible role:** BE · **Reviewer:** AI
+
+Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
+
+_Working content: TBD._
+
+##### 3. Preserve candidate and attempt history
+
+**Responsible role:** SEC · **Reviewer:** AI
+
+Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
+
+_Working content: TBD._
+
+#### Current understanding & proposed design
+
+Write a concise conceptual model in your own words. Include purpose, inputs, outputs, responsibilities, boundaries and what happens when the expected input is missing or invalid. Compare alternatives when the choice matters.
+
+#### Example scenario
+
+**Starter case:** A dependency change invalidates a downstream result.
+
+Describe input, expected behavior, result and what happens in a failure or ambiguous variant. This is a design exercise, not an implemented test result.
+
+#### Expected deliverables — output format
+
+Complete the following tailored table as part of this page. Add a diagram or short scenario when it makes the explanation clearer.
+
+| Failure class | repair option | impact | recheck |
+| --- | --- | --- | --- |
+| TBD | TBD | TBD | TBD |
+
+- A clear answer to the objective and a coherent proposed model.
+- The completed table with at least one meaningful scenario; no invented implementation details.
+- An explicit list of assumptions, uncertainties and material decisions.
+
+#### Open questions
+
+| ID | Question | Impact / what it blocks | Classification | Research |
+|---|---|---|---|---|
+| `RECOVERY-STRATEGY-Q01` | When is replanning necessary instead of repairing a step? | Assess during exploration | To triage | Create only if deeper investigation is needed |
+
+#### Research & decisions
+
+Link evidence, alternatives and rationale; indicate whether a recommendation is proposed or agreed. See [Research Library](LIBRARY) and [Decision Log](DECISIONS).
+
+#### Review criteria
+
+- [ ] Each required-work section has a clear answer or an explicit unresolved question.
+- [ ] The output table addresses all named fields and the example is understandable.
+- [ ] Boundaries match the parent component, and affected specialists are consulted.
+- [ ] Claims are evidence-backed; unknowns and design choices are marked.
+- [ ] The reviewer is a different person from the owner, and review scope is recorded.
+
+#### Jira work & implementation handoff
+
+Track scoped design/research work now in Jira; implementation requires an agreed design slice. Use [Work Package & Jira Template](WAYS#t-jira). No Jira tickets created.
+
+#### Design changes
+
+Record meaningful revisions here with date, reason and affected decisions; preserve superseded rationale.
+
+#### Decision block
+
+If the originating question blocks a deliverable, record its ID, affected scope, owner, research/evidence link, Jira dependency, decision and unblock criteria in [Open Questions & Design Blockers](QUESTIONS). Do not mark starter questions as confirmed blockers without triage.
+
+#### Review record
+
+| Version | Actual reviewer | Outcome | Changes / evidence |
+|---|---|---|---|
+| v0.1 | TBD | Not reviewed | TBD |
+
+### RECOVERY-LIMITS
+
+**Recovery Limits** · **Owner:** SEC · **Contributors:** DO · **Reviewer:** TL · **Status:** Not Started
+
+#### Objective
+
+Explore bounded recovery budgets and stopping conditions.
+
+#### Required work & writing guidance
+
+##### 1. Define limits on attempts, time, resources and side effects
+
+**Responsible role:** SEC · **Reviewer:** TL
+
+Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
+
+_Working content: TBD._
+
+##### 2. Identify loop detection
+
+**Responsible role:** DO · **Reviewer:** TL
+
+Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
+
+_Working content: TBD._
+
+##### 3. Describe exhausted and unsafe conditions
+
+**Responsible role:** DO · **Reviewer:** TL
+
+Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
+
+_Working content: TBD._
+
+#### Current understanding & proposed design
+
+Write a concise conceptual model in your own words. Include purpose, inputs, outputs, responsibilities, boundaries and what happens when the expected input is missing or invalid. Compare alternatives when the choice matters.
+
+#### Example scenario
+
+**Starter case:** Repeated retries may duplicate an external side effect.
+
+Describe input, expected behavior, result and what happens in a failure or ambiguous variant. This is a design exercise, not an implemented test result.
+
+#### Expected deliverables — output format
+
+Complete the following tailored table as part of this page. Add a diagram or short scenario when it makes the explanation clearer.
+
+| Limit | trigger | stop behavior | authority |
+| --- | --- | --- | --- |
+| TBD | TBD | TBD | TBD |
+
+- A clear answer to the objective and a coherent proposed model.
+- The completed table with at least one meaningful scenario; no invented implementation details.
+- An explicit list of assumptions, uncertainties and material decisions.
+
+#### Open questions
+
+| ID | Question | Impact / what it blocks | Classification | Research |
+|---|---|---|---|---|
+| `RECOVERY-LIMITS-Q01` | Which events require immediate stop rather than retry? | Assess during exploration | To triage | Create only if deeper investigation is needed |
+
+#### Research & decisions
+
+Link evidence, alternatives and rationale; indicate whether a recommendation is proposed or agreed. See [Research Library](LIBRARY) and [Decision Log](DECISIONS).
+
+#### Review criteria
+
+- [ ] Each required-work section has a clear answer or an explicit unresolved question.
+- [ ] The output table addresses all named fields and the example is understandable.
+- [ ] Boundaries match the parent component, and affected specialists are consulted.
+- [ ] Claims are evidence-backed; unknowns and design choices are marked.
+- [ ] The reviewer is a different person from the owner, and review scope is recorded.
+
+#### Jira work & implementation handoff
+
+Track scoped design/research work now in Jira; implementation requires an agreed design slice. Use [Work Package & Jira Template](WAYS#t-jira). No Jira tickets created.
+
+#### Design changes
+
+Record meaningful revisions here with date, reason and affected decisions; preserve superseded rationale.
+
+#### Decision block
+
+If the originating question blocks a deliverable, record its ID, affected scope, owner, research/evidence link, Jira dependency, decision and unblock criteria in [Open Questions & Design Blockers](QUESTIONS). Do not mark starter questions as confirmed blockers without triage.
+
+#### Review record
+
+| Version | Actual reviewer | Outcome | Changes / evidence |
+|---|---|---|---|
+| v0.1 | TBD | Not reviewed | TBD |
+
+### RECOVERY-ESCALATION
+
+**Escalation & Human Decisions** · **Owner:** UX · **Contributors:** AI, FE · **Reviewer:** TL · **Status:** Not Started
+
+#### Objective
+
+Design escalation when automated repair is insufficient.
+
+#### Required work & writing guidance
+
+##### 1. Define triggers and information shown to humans
+
+**Responsible role:** UX · **Reviewer:** TL
+
+Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
+
+_Working content: TBD._
+
+##### 2. Connect Ask & Decide
+
+**Responsible role:** AI · **Reviewer:** TL
+
+Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
+
+_Working content: TBD._
+
+##### 3. Describe rejected and absent responses
+
+**Responsible role:** FE · **Reviewer:** TL
+
+Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
+
+_Working content: TBD._
+
+#### Current understanding & proposed design
+
+Write a concise conceptual model in your own words. Include purpose, inputs, outputs, responsibilities, boundaries and what happens when the expected input is missing or invalid. Compare alternatives when the choice matters.
+
+#### Example scenario
+
+**Starter case:** Repair requires permission outside the original plan.
+
+Describe input, expected behavior, result and what happens in a failure or ambiguous variant. This is a design exercise, not an implemented test result.
+
+#### Expected deliverables — output format
+
+Complete the following tailored table as part of this page. Add a diagram or short scenario when it makes the explanation clearer.
+
+| Trigger | recipient | evidence | options | resulting state |
+| --- | --- | --- | --- | --- |
+| TBD | TBD | TBD | TBD | TBD |
+
+- A clear answer to the objective and a coherent proposed model.
+- The completed table with at least one meaningful scenario; no invented implementation details.
+- An explicit list of assumptions, uncertainties and material decisions.
+
+#### Open questions
+
+| ID | Question | Impact / what it blocks | Classification | Research |
+|---|---|---|---|---|
+| `RECOVERY-ESCALATION-Q01` | When must a human authorize a new recovery scope? | Assess during exploration | To triage | Create only if deeper investigation is needed |
+
+#### Research & decisions
+
+Link evidence, alternatives and rationale; indicate whether a recommendation is proposed or agreed. See [Research Library](LIBRARY) and [Decision Log](DECISIONS).
+
+#### Review criteria
+
+- [ ] Each required-work section has a clear answer or an explicit unresolved question.
+- [ ] The output table addresses all named fields and the example is understandable.
+- [ ] Boundaries match the parent component, and affected specialists are consulted.
+- [ ] Claims are evidence-backed; unknowns and design choices are marked.
+- [ ] The reviewer is a different person from the owner, and review scope is recorded.
+
+#### Jira work & implementation handoff
+
+Track scoped design/research work now in Jira; implementation requires an agreed design slice. Use [Work Package & Jira Template](WAYS#t-jira). No Jira tickets created.
+
+#### Design changes
+
+Record meaningful revisions here with date, reason and affected decisions; preserve superseded rationale.
+
+#### Decision block
+
+If the originating question blocks a deliverable, record its ID, affected scope, owner, research/evidence link, Jira dependency, decision and unblock criteria in [Open Questions & Design Blockers](QUESTIONS). Do not mark starter questions as confirmed blockers without triage.
+
+#### Review record
+
+| Version | Actual reviewer | Outcome | Changes / evidence |
+|---|---|---|---|
+| v0.1 | TBD | Not reviewed | TBD |
+
+## Review record
+
+| Version | Actual reviewer | Outcome | Changes / evidence |
+|---|---|---|---|
+| v0.1 | TBD | Not reviewed | TBD |

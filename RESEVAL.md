@@ -1,22 +1,21 @@
 # Research Evaluation
 
-> **Page ID:** `RESEVAL` · **Type:** Guide / working page · **Phase:** Design now — protocol before results  
-> **Status:** Not Started — scaffold; proposed role assignment only.
+> **Page ID:** `RESEVAL` · **Type:** Working page · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
 | Responsibility | Role |
 |---|---|
-| Owner | AI Engineer & Research Lead |
-| Contributors | Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner), Frontend Engineer (Frontend Owner), DevOps Engineer (Infrastructure Owner), UI/UX Designer & Mobile (Design Owner) |
-| Reviewer | Technical Lead / Software Architect |
-| Last reviewed / role confirmation | TBD — confirm during team assignment |
-
-> **Objective:** Design defensible experiments that assess whether the product idea offers measurable benefit.
+| Owner | AI — AI Engineer & Research Lead |
+| Contributors | BE, SEC, FE |
+| Reviewer | TL — Technical Lead / Software Architect |
+| Actual assignment / review | TBD in Jira; confirm different people |
 
 ## How to complete this page
 
 Write in English. Replace prompts with actual findings; keep unresolved questions visible. Use short paragraphs, tables and diagrams only when they improve understanding. Label evidence, assumptions and proposals separately.
 
 ## Hypotheses & metrics
+
+**Responsible role:** AI · **Reviewer:** TL. Confirm actual assignment in Jira.
 
 **Required work:** Define falsifiable claims and measurable outcomes before testing.
 
@@ -26,6 +25,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Baselines & protocol
 
+**Responsible role:** BE · **Reviewer:** TL. Confirm actual assignment in Jira.
+
 **Required work:** Compare matched tasks and resources where feasible; specify samples, controls, confounds and versioned setup.
 
 **Expected output / writing format:** Baseline / task set / controls / metric / limitations.
@@ -33,6 +34,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 **Working content:** _To be developed by the owner and contributors._
 
 ## Analysis plan
+
+**Responsible role:** SEC · **Reviewer:** TL. Confirm actual assignment in Jira.
 
 **Required work:** Decide how to report uncertainty, failures and negative results before inspecting results.
 
@@ -49,4 +52,18 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Related pages
 
-[Testing & Evaluation](TEST) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
+[Testing & Evaluation](Home#05--testing--evaluation) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
+
+## Review record
+
+| Version | Actual reviewer | Outcome | Changes / evidence |
+|---|---|---|---|
+| v0.1 | TBD | Not reviewed | TBD |
+
+## Required final output
+
+**Accountable:** AI · **Contributors:** BE, SEC, FE · **Review:** TL.
+
+Evaluation protocol with hypotheses, baselines, task sets, metrics and analysis plan.
+
+Acceptance: evidence-backed claims, clear unresolved items, consistency with affected pages, and independent review record.

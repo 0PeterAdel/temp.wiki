@@ -1,16 +1,13 @@
 # Verification & Evaluation
 
-> **Page ID:** `VERIFY` · **Type:** Component workspace · **Phase:** Design now  
-> **Status:** Not Started — scaffold; proposed role assignment only.
+> **Page ID:** `VERIFY` · **Type:** Component design workspace · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
 | Responsibility | Role |
 |---|---|
-| Owner | AI Engineer & Research Lead |
-| Contributors | Backend Engineer (Data & Persistence Owner), Backend Lead, Frontend Engineer (Frontend Owner) |
-| Reviewer | Cybersecurity & Backend Engineer (Security Owner) |
-| Last reviewed / role confirmation | TBD — confirm during team assignment |
-
-[Runtime Layers](LAYERS) · [Architecture Overview](ARCH)
+| Owner | SEC — Cybersecurity & Backend Engineer (Security Owner) |
+| Contributors | AI, BE |
+| Reviewer | TL — Technical Lead / Software Architect |
+| Actual assignment / review | TBD in Jira; confirm different people |
 
 ## Overview & current understanding
 
@@ -32,14 +29,14 @@ Describe the normal input → behavior → output flow; include ambiguous, denie
 
 ## Elements & ownership
 
-One page per substantial element. The component owner coordinates; element owners write their page and reviewers check it. Listed contributors are suggestions, and other disciplines may join research. Reviewers must not co-author the material they independently review. Split, merge or move elements when the design requires it.
+The component owner integrates the design. Eight substantial elements retain independent pages; all other elements are canonical sections. Confirm actual assignees in Jira, and never let a co-author independently approve the same work.
 
-| Element | Owner | Contributors | Reviewer | Expected design output |
+| Element | Owner | Contributors | Reviewer | Expected output fields |
 |---|---|---|---|---|
-| [Evidence Model & Provenance](VERIFY-EVIDENCE) | Backend Engineer (Data & Persistence Owner) | AI Engineer & Research Lead, Backend Lead | Cybersecurity & Backend Engineer (Security Owner) | Evidence type / source / binding / trust / validation |
-| [Independent Checks](VERIFY-CHECKS) | Cybersecurity & Backend Engineer (Security Owner) | AI Engineer & Research Lead, Backend Engineer (Data & Persistence Owner), Frontend Engineer (Frontend Owner) | Technical Lead / Software Architect | Check / author / runner / isolation / independence claim |
-| [Evaluation Criteria](VERIFY-CRITERIA) | AI Engineer & Research Lead | UI/UX Designer & Mobile (Design Owner), Backend Engineer (Data & Persistence Owner) | Technical Lead / Software Architect | Requirement / criterion / evidence / method / ambiguity |
-| [Verification Results](VERIFY-RESULTS) | AI Engineer & Research Lead | Backend Engineer (Data & Persistence Owner), Backend Lead | Cybersecurity & Backend Engineer (Security Owner) | Criterion / result / evidence / confidence limitation / next action |
+| [Evidence Model & Provenance](VERIFY#verify-evidence) | BE | AI | SEC | Evidence type / source / binding / trust / validation |
+| [Independent Checks](VERIFY-CHECKS) | SEC | AI, BE | TL | Check / author / runner / isolation / independence claim |
+| [Evaluation Criteria](VERIFY#verify-criteria) | AI |  | TL | Requirement / criterion / evidence / method / ambiguity |
+| [Verification Results](VERIFY#verify-results) | AI | BE | SEC | Criterion / result / evidence / confidence limitation / next action |
 
 ## Expected component outputs
 
@@ -48,16 +45,16 @@ One page per substantial element. The component owner coordinates; element owner
 - Element deliverables integrated into a consistent model; unresolved cross-element conflicts visible.
 - Material questions and their impact, linked research and decisions; no silent assumptions.
 
-## Open questions / blockers
+## Open questions & decision blocks
 
 The following are starter prompts, not confirmed blockers. The owner must classify them after discussion. Detailed question records live in the element pages.
 
 | Question | Impact / affected element | Classification | Source |
 |---|---|---|---|
-| What evidence is sufficient for each kind of claim? | Evidence Model & Provenance | To triage | [Question & work](VERIFY-EVIDENCE) |
+| What evidence is sufficient for each kind of claim? | Evidence Model & Provenance | To triage | [Question & work](VERIFY#verify-evidence) |
 | Is independently rerunning executor-authored tests sufficient? | Independent Checks | To triage | [Question & work](VERIFY-CHECKS) |
-| How can criteria be defined before seeing candidate outputs? | Evaluation Criteria | To triage | [Question & work](VERIFY-CRITERIA) |
-| How should conflicting check results be handled? | Verification Results | To triage | [Question & work](VERIFY-RESULTS) |
+| How can criteria be defined before seeing candidate outputs? | Evaluation Criteria | To triage | [Question & work](VERIFY#verify-criteria) |
+| How should conflicting check results be handled? | Verification Results | To triage | [Question & work](VERIFY#verify-results) |
 
 ## Dependencies & shared responsibilities
 
@@ -71,9 +68,9 @@ Link investigation notes and material decisions; write their effect on this comp
 
 [Open Questions](QUESTIONS) · [Research Library](LIBRARY) · [Decision Log](DECISIONS)
 
-## Implementation & Jira (later)
+## Jira work & implementation handoff
 
-Only fill this when a relevant design slice is agreed and the scope is clear. Use the [Work Package & Jira Template](T-JIRA); Jira owns delivery status.
+Track design and research now; implementation requires an agreed design slice. Use the [Work Package & Jira Template](WAYS#t-jira); Jira owns delivery status.
 
 | Work package | Design reference | Expected outcome | Dependencies | Jira link |
 |---|---|---|---|---|
@@ -91,3 +88,293 @@ Only fill this when a relevant design slice is agreed and the scope is clear. Us
 | Date / version | Change | Reason / decision link | Impact |
 |---|---|---|---|
 | Initial scaffold | Candidate elements and questions | Source discussion; not approved design | Review with team |
+
+## Responsibilities, boundaries & handoff review
+
+Record allowed authority, excluded responsibilities, input and output schemas at a conceptual level, source and destination, invalid/missing inputs, failure paths, and affected requirements. Draw a normal and alternative workflow; reconcile with [System Workflow](WORKFLOW) and [End-to-End Scenarios](SCENARIOS).
+
+## Element workspaces
+
+### VERIFY-EVIDENCE
+
+**Evidence Model & Provenance** · **Owner:** BE · **Contributors:** AI · **Reviewer:** SEC · **Status:** Not Started
+
+#### Objective
+
+Define what counts as usable evidence for checking task requirements.
+
+#### Required work & writing guidance
+
+##### 1. Classify evidence sources and trust levels
+
+**Responsible role:** BE · **Reviewer:** SEC
+
+Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
+
+_Working content: TBD._
+
+##### 2. Explore candidate/version binding
+
+**Responsible role:** AI · **Reviewer:** SEC
+
+Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
+
+_Working content: TBD._
+
+##### 3. Identify tampering, missing and stale evidence
+
+**Responsible role:** AI · **Reviewer:** SEC
+
+Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
+
+_Working content: TBD._
+
+#### Current understanding & proposed design
+
+Write a concise conceptual model in your own words. Include purpose, inputs, outputs, responsibilities, boundaries and what happens when the expected input is missing or invalid. Compare alternatives when the choice matters.
+
+#### Example scenario
+
+**Starter case:** A test log refers to an older candidate version.
+
+Describe input, expected behavior, result and what happens in a failure or ambiguous variant. This is a design exercise, not an implemented test result.
+
+#### Expected deliverables — output format
+
+Complete the following tailored table as part of this page. Add a diagram or short scenario when it makes the explanation clearer.
+
+| Evidence type | source | binding | trust | validation |
+| --- | --- | --- | --- | --- |
+| TBD | TBD | TBD | TBD | TBD |
+
+- A clear answer to the objective and a coherent proposed model.
+- The completed table with at least one meaningful scenario; no invented implementation details.
+- An explicit list of assumptions, uncertainties and material decisions.
+
+#### Open questions
+
+| ID | Question | Impact / what it blocks | Classification | Research |
+|---|---|---|---|---|
+| `VERIFY-EVIDENCE-Q01` | What evidence is sufficient for each kind of claim? | Assess during exploration | To triage | Create only if deeper investigation is needed |
+
+#### Research & decisions
+
+Link evidence, alternatives and rationale; indicate whether a recommendation is proposed or agreed. See [Research Library](LIBRARY) and [Decision Log](DECISIONS).
+
+#### Review criteria
+
+- [ ] Each required-work section has a clear answer or an explicit unresolved question.
+- [ ] The output table addresses all named fields and the example is understandable.
+- [ ] Boundaries match the parent component, and affected specialists are consulted.
+- [ ] Claims are evidence-backed; unknowns and design choices are marked.
+- [ ] The reviewer is a different person from the owner, and review scope is recorded.
+
+#### Jira work & implementation handoff
+
+Track scoped design/research work now in Jira; implementation requires an agreed design slice. Use [Work Package & Jira Template](WAYS#t-jira). No Jira tickets created.
+
+#### Design changes
+
+Record meaningful revisions here with date, reason and affected decisions; preserve superseded rationale.
+
+#### Decision block
+
+If the originating question blocks a deliverable, record its ID, affected scope, owner, research/evidence link, Jira dependency, decision and unblock criteria in [Open Questions & Design Blockers](QUESTIONS). Do not mark starter questions as confirmed blockers without triage.
+
+#### Review record
+
+| Version | Actual reviewer | Outcome | Changes / evidence |
+|---|---|---|---|
+| v0.1 | TBD | Not reviewed | TBD |
+
+- [Independent Checks](VERIFY-CHECKS) — independent workspace.
+
+### VERIFY-CRITERIA
+
+**Evaluation Criteria** · **Owner:** AI · **Contributors:**  · **Reviewer:** TL · **Status:** Not Started
+
+#### Objective
+
+Define how requirements map to checkable criteria before judging outcomes.
+
+#### Required work & writing guidance
+
+##### 1. Distinguish objective and subjective checks
+
+**Responsible role:** AI · **Reviewer:** TL
+
+Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
+
+_Working content: TBD._
+
+##### 2. Explore frozen versus revisable criteria
+
+**Responsible role:** AI · **Reviewer:** TL
+
+Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
+
+_Working content: TBD._
+
+##### 3. Describe coverage and unclear requirements
+
+**Responsible role:** AI · **Reviewer:** TL
+
+Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
+
+_Working content: TBD._
+
+#### Current understanding & proposed design
+
+Write a concise conceptual model in your own words. Include purpose, inputs, outputs, responsibilities, boundaries and what happens when the expected input is missing or invalid. Compare alternatives when the choice matters.
+
+#### Example scenario
+
+**Starter case:** A requirement has no exact automated test.
+
+Describe input, expected behavior, result and what happens in a failure or ambiguous variant. This is a design exercise, not an implemented test result.
+
+#### Expected deliverables — output format
+
+Complete the following tailored table as part of this page. Add a diagram or short scenario when it makes the explanation clearer.
+
+| Requirement | criterion | evidence | method | ambiguity |
+| --- | --- | --- | --- | --- |
+| TBD | TBD | TBD | TBD | TBD |
+
+- A clear answer to the objective and a coherent proposed model.
+- The completed table with at least one meaningful scenario; no invented implementation details.
+- An explicit list of assumptions, uncertainties and material decisions.
+
+#### Open questions
+
+| ID | Question | Impact / what it blocks | Classification | Research |
+|---|---|---|---|---|
+| `VERIFY-CRITERIA-Q01` | How can criteria be defined before seeing candidate outputs? | Assess during exploration | To triage | Create only if deeper investigation is needed |
+
+#### Research & decisions
+
+Link evidence, alternatives and rationale; indicate whether a recommendation is proposed or agreed. See [Research Library](LIBRARY) and [Decision Log](DECISIONS).
+
+#### Review criteria
+
+- [ ] Each required-work section has a clear answer or an explicit unresolved question.
+- [ ] The output table addresses all named fields and the example is understandable.
+- [ ] Boundaries match the parent component, and affected specialists are consulted.
+- [ ] Claims are evidence-backed; unknowns and design choices are marked.
+- [ ] The reviewer is a different person from the owner, and review scope is recorded.
+
+#### Jira work & implementation handoff
+
+Track scoped design/research work now in Jira; implementation requires an agreed design slice. Use [Work Package & Jira Template](WAYS#t-jira). No Jira tickets created.
+
+#### Design changes
+
+Record meaningful revisions here with date, reason and affected decisions; preserve superseded rationale.
+
+#### Decision block
+
+If the originating question blocks a deliverable, record its ID, affected scope, owner, research/evidence link, Jira dependency, decision and unblock criteria in [Open Questions & Design Blockers](QUESTIONS). Do not mark starter questions as confirmed blockers without triage.
+
+#### Review record
+
+| Version | Actual reviewer | Outcome | Changes / evidence |
+|---|---|---|---|
+| v0.1 | TBD | Not reviewed | TBD |
+
+### VERIFY-RESULTS
+
+**Verification Results** · **Owner:** AI · **Contributors:** BE · **Reviewer:** SEC · **Status:** Not Started
+
+#### Objective
+
+Define result semantics and handoff to recovery or completion.
+
+#### Required work & writing guidance
+
+##### 1. Distinguish pass, fail and inconclusive
+
+**Responsible role:** AI · **Reviewer:** SEC
+
+Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
+
+_Working content: TBD._
+
+##### 2. Specify missing-evidence handling
+
+**Responsible role:** BE · **Reviewer:** SEC
+
+Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
+
+_Working content: TBD._
+
+##### 3. Explore conflicting observations and result provenance
+
+**Responsible role:** BE · **Reviewer:** SEC
+
+Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
+
+_Working content: TBD._
+
+#### Current understanding & proposed design
+
+Write a concise conceptual model in your own words. Include purpose, inputs, outputs, responsibilities, boundaries and what happens when the expected input is missing or invalid. Compare alternatives when the choice matters.
+
+#### Example scenario
+
+**Starter case:** One independent check passes and another cannot run.
+
+Describe input, expected behavior, result and what happens in a failure or ambiguous variant. This is a design exercise, not an implemented test result.
+
+#### Expected deliverables — output format
+
+Complete the following tailored table as part of this page. Add a diagram or short scenario when it makes the explanation clearer.
+
+| Criterion | result | evidence | confidence limitation | next action |
+| --- | --- | --- | --- | --- |
+| TBD | TBD | TBD | TBD | TBD |
+
+- A clear answer to the objective and a coherent proposed model.
+- The completed table with at least one meaningful scenario; no invented implementation details.
+- An explicit list of assumptions, uncertainties and material decisions.
+
+#### Open questions
+
+| ID | Question | Impact / what it blocks | Classification | Research |
+|---|---|---|---|---|
+| `VERIFY-RESULTS-Q01` | How should conflicting check results be handled? | Assess during exploration | To triage | Create only if deeper investigation is needed |
+
+#### Research & decisions
+
+Link evidence, alternatives and rationale; indicate whether a recommendation is proposed or agreed. See [Research Library](LIBRARY) and [Decision Log](DECISIONS).
+
+#### Review criteria
+
+- [ ] Each required-work section has a clear answer or an explicit unresolved question.
+- [ ] The output table addresses all named fields and the example is understandable.
+- [ ] Boundaries match the parent component, and affected specialists are consulted.
+- [ ] Claims are evidence-backed; unknowns and design choices are marked.
+- [ ] The reviewer is a different person from the owner, and review scope is recorded.
+
+#### Jira work & implementation handoff
+
+Track scoped design/research work now in Jira; implementation requires an agreed design slice. Use [Work Package & Jira Template](WAYS#t-jira). No Jira tickets created.
+
+#### Design changes
+
+Record meaningful revisions here with date, reason and affected decisions; preserve superseded rationale.
+
+#### Decision block
+
+If the originating question blocks a deliverable, record its ID, affected scope, owner, research/evidence link, Jira dependency, decision and unblock criteria in [Open Questions & Design Blockers](QUESTIONS). Do not mark starter questions as confirmed blockers without triage.
+
+#### Review record
+
+| Version | Actual reviewer | Outcome | Changes / evidence |
+|---|---|---|---|
+| v0.1 | TBD | Not reviewed | TBD |
+
+## Review record
+
+| Version | Actual reviewer | Outcome | Changes / evidence |
+|---|---|---|---|
+| v0.1 | TBD | Not reviewed | TBD |

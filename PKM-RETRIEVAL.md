@@ -1,16 +1,13 @@
 # Retrieval & Context Assembly
 
-> **Page ID:** `PKM-RETRIEVAL` · **Type:** Element workspace · **Phase:** Design now  
-> **Status:** Not Started — scaffold; proposed role assignment only.
+> **Page ID:** `PKM-RETRIEVAL` · **Type:** Element workspace · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
 | Responsibility | Role |
 |---|---|
-| Owner | AI Engineer & Research Lead |
-| Contributors | Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner) |
-| Reviewer | Technical Lead / Software Architect |
-| Last reviewed / role confirmation | TBD — confirm during team assignment |
-
-[Parent component](PKM) · [Architecture map](ARCH)
+| Owner | AI — AI Engineer & Research Lead |
+| Contributors | BE, SEC |
+| Reviewer | TL — Technical Lead / Software Architect |
+| Actual assignment / review | TBD in Jira; confirm different people |
 
 ## Objective
 
@@ -20,17 +17,23 @@ Explore retrieval and context assembly for shared capabilities.
 
 ### 1. Compare relevance and freshness strategies
 
+**Responsible role:** AI · **Reviewer:** TL
+
 Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
 
 _Working content: TBD._
 
 ### 2. Describe retrieval filters and provenance
 
+**Responsible role:** BE · **Reviewer:** TL
+
 Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
 
 _Working content: TBD._
 
 ### 3. Handle missing and untrusted results
+
+**Responsible role:** SEC · **Reviewer:** TL
 
 Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
 
@@ -76,10 +79,20 @@ Link evidence, alternatives and rationale; indicate whether a recommendation is 
 - [ ] Claims are evidence-backed; unknowns and design choices are marked.
 - [ ] The reviewer is a different person from the owner, and review scope is recorded.
 
-## Implementation & Jira (later)
+## Jira work & implementation handoff
 
-Use [Work Package & Jira Template](T-JIRA) only when the relevant design is agreed, or track a clearly scoped research spike. No Jira tickets created.
+Track scoped design/research work now in Jira; implementation requires an agreed design slice. Use [Work Package & Jira Template](WAYS#t-jira). No Jira tickets created.
 
 ## Design changes
 
 Record meaningful revisions here with date, reason and affected decisions; preserve superseded rationale.
+
+## Decision block
+
+If the originating question blocks a deliverable, record its ID, affected scope, owner, research/evidence link, Jira dependency, decision and unblock criteria in [Open Questions & Design Blockers](QUESTIONS). Do not mark starter questions as confirmed blockers without triage.
+
+## Review record
+
+| Version | Actual reviewer | Outcome | Changes / evidence |
+|---|---|---|---|
+| v0.1 | TBD | Not reviewed | TBD |

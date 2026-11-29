@@ -1,22 +1,21 @@
 # Project Overview
 
-> **Page ID:** `OVERVIEW` · **Type:** Guide / working page · **Phase:** Design now  
-> **Status:** Not Started — scaffold; proposed role assignment only.
+> **Page ID:** `OVERVIEW` · **Type:** Working page · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
 | Responsibility | Role |
 |---|---|
-| Owner | Product Owner |
-| Contributors | UI/UX Designer & Mobile (Design Owner), Backend Lead |
-| Reviewer | Frontend Engineer (Frontend Owner) |
-| Last reviewed / role confirmation | TBD — confirm during team assignment |
-
-> **Objective:** Create a shared product explanation that any member can explain without implementation jargon.
+| Owner | PO — Product Owner |
+| Contributors | UX |
+| Reviewer | TL — Technical Lead / Software Architect |
+| Actual assignment / review | TBD in Jira; confirm different people |
 
 ## How to complete this page
 
 Write in English. Replace prompts with actual findings; keep unresolved questions visible. Use short paragraphs, tables and diagrams only when they improve understanding. Label evidence, assumptions and proposals separately.
 
 ## Product identity
+
+**Responsible role:** PO · **Reviewer:** TL. Confirm actual assignment in Jira.
 
 **Required work:** State the working name, audience and one-paragraph definition; distinguish an AI-assisted runtime from an individual agent.
 
@@ -26,6 +25,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Core value
 
+**Responsible role:** UX · **Reviewer:** TL. Confirm actual assignment in Jira.
+
 **Required work:** Explain what the platform aims to improve; mark any superiority claim as a hypothesis.
 
 **Expected output / writing format:** Table: problem / intended capability / evidence needed.
@@ -34,6 +35,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Key capabilities
 
+**Responsible role:** UX · **Reviewer:** TL. Confirm actual assignment in Jira.
+
 **Required work:** Describe the current intended capabilities and link the architecture map; separate candidate and agreed capabilities.
 
 **Expected output / writing format:** Capability / purpose / design status / link.
@@ -41,6 +44,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 **Working content:** _To be developed by the owner and contributors._
 
 ## Project boundaries
+
+**Responsible role:** UX · **Reviewer:** TL. Confirm actual assignment in Jira.
 
 **Required work:** Explain what the product is not; link scope and use cases.
 
@@ -57,4 +62,18 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Related pages
 
-[Project](PROJECT) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
+[Project](Home#01--project) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
+
+## Review record
+
+| Version | Actual reviewer | Outcome | Changes / evidence |
+|---|---|---|---|
+| v0.1 | TBD | Not reviewed | TBD |
+
+## Required final output
+
+**Accountable:** PO · **Contributors:** UX · **Review:** TL.
+
+Product definition and capability map; include intended users, value, boundaries and an example.
+
+Acceptance: evidence-backed claims, clear unresolved items, consistency with affected pages, and independent review record.

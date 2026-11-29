@@ -1,16 +1,13 @@
 # Research Library
 
-> **Page ID:** `LIBRARY` · **Type:** Guide / working page · **Phase:** Design now  
-> **Status:** Not Started — scaffold; proposed role assignment only.
+> **Page ID:** `LIBRARY` · **Type:** Working page · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
 | Responsibility | Role |
 |---|---|
-| Owner | AI Engineer & Research Lead |
-| Contributors | Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner), DevOps Engineer (Infrastructure Owner), Frontend Engineer (Frontend Owner), UI/UX Designer & Mobile (Design Owner) |
-| Reviewer | Technical Lead / Software Architect |
-| Last reviewed / role confirmation | TBD — confirm during team assignment |
-
-> **Objective:** Maintain one research note per meaningful investigation; any discipline may participate.
+| Owner | AI — AI Engineer & Research Lead |
+| Contributors | BE, SEC, FE, UX |
+| Reviewer | TL — Technical Lead / Software Architect |
+| Actual assignment / review | TBD in Jira; confirm different people |
 
 ## How to complete this page
 
@@ -49,8 +46,45 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Related pages
 
-[Research & Decisions](RESEARCH) · [Shift Core — Home](Home)
+[Research & Decisions](Home#03--research--decisions) · [Shift Core — Home](Home)
 
 ## Starter investigation (example, not assigned)
 
-[Example Research Note — Agent vs Runtime](RQ-EXEC-001) — shows how to connect an open question to a research note.
+[Example Research Note — Agent vs Runtime](LIBRARY#rq-exec-001) — shows how to connect an open question to a research note.
+
+## Review record
+
+| Version | Actual reviewer | Outcome | Changes / evidence |
+|---|---|---|---|
+| v0.1 | TBD | Not reviewed | TBD |
+
+## RQ-EXEC-001
+
+**Illustrative research note; not assigned or completed.**
+
+### Question
+What responsibilities belong to an AI agent, agent runtime and orchestration/control platform?
+
+**Origin:** [Execution Model & Boundaries](EXEC-MODEL) · **Affected design:** [Task Execution](EXEC) and [Task Preparation](PREP).
+
+### Why it matters
+The boundary influences adapters, task control, permission enforcement, outputs and independent verification. Assess whether the question blocks any particular element.
+
+### What we know
+The supplied discussion raises this distinction; no definitive terminology or architecture choice has been established by this note.
+
+### Investigation plan
+Compare definitions and responsibilities in primary technical documentation; include at least two distinct system approaches. Record differences in control, execution environment, tool authority, state and evidence. Invite a frontend contributor to understand user-visible consequences.
+
+| Source / candidate | Agent responsibility | Runtime responsibility | Platform responsibility | Limitations |
+|---|---|---|---|---|
+| TBD | TBD | TBD | TBD | TBD |
+
+### Findings
+Not researched yet. Add source links and actual observations; do not infer capabilities from product names.
+
+### Recommendation & impact
+Pending. Draw the responsibility map, identify alternatives, and update the originating page if agreed.
+
+### Decision link
+[Example Decision Record — Execution Boundary](DECISIONS#dec-example) — illustrative open record.

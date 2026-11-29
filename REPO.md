@@ -1,22 +1,21 @@
 # Repository & Engineering Guide
 
-> **Page ID:** `REPO` · **Type:** Guide / working page · **Phase:** Later — foundation when needed  
-> **Status:** Not Started — scaffold; proposed role assignment only.
+> **Page ID:** `REPO` · **Type:** Working page · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
 | Responsibility | Role |
 |---|---|
-| Owner | Backend Lead |
-| Contributors | Cybersecurity & Backend Engineer (Security Owner), Frontend Engineer (Frontend Owner), AI Engineer & Research Lead |
-| Reviewer | DevOps Engineer (Infrastructure Owner) |
-| Last reviewed / role confirmation | TBD — confirm during team assignment |
-
-> **Objective:** Define how the real product repository supports traceable engineering without copying the Wiki.
+| Owner | BL — Backend Lead |
+| Contributors | DO, FE, SEC |
+| Reviewer | AI — AI Engineer & Research Lead |
+| Actual assignment / review | TBD in Jira; confirm different people |
 
 ## How to complete this page
 
 Write in English. Replace prompts with actual findings; keep unresolved questions visible. Use short paragraphs, tables and diagrams only when they improve understanding. Label evidence, assumptions and proposals separately.
 
 ## Repository layout
+
+**Responsible role:** BL · **Reviewer:** AI. Confirm actual assignment in Jira.
 
 **Required work:** Describe apps, services, shared contracts, domain packs, database, infrastructure, tests, docs and academic artifacts as a proposed layout until approved.
 
@@ -26,6 +25,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Git & quality workflow
 
+**Responsible role:** DO · **Reviewer:** AI. Confirm actual assignment in Jira.
+
 **Required work:** Specify main-based short-lived branches, review and CI as the earlier proposed direction; confirm before adopting.
 
 **Expected output / writing format:** Rule / rationale / enforcement / exceptions.
@@ -34,6 +35,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Documentation boundary
 
+**Responsible role:** FE · **Reviewer:** AI. Confirm actual assignment in Jira.
+
 **Required work:** Map canonical engineering specifications, ADRs, experiments and academic source files to their real repository locations.
 
 **Expected output / writing format:** Artifact / canonical source / Wiki link policy.
@@ -41,6 +44,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 **Working content:** _To be developed by the owner and contributors._
 
 ## Local development
+
+**Responsible role:** SEC · **Reviewer:** AI. Confirm actual assignment in Jira.
 
 **Required work:** Link actual setup commands only when verified.
 
@@ -57,4 +62,43 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Related pages
 
-[Development](DEVELOP) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
+[Development](Home#04--development) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
+
+## Review record
+
+| Version | Actual reviewer | Outcome | Changes / evidence |
+|---|---|---|---|
+| v0.1 | TBD | Not reviewed | TBD |
+
+## Required final output
+
+**Accountable:** BL · **Contributors:** DO, FE, SEC · **Review:** AI.
+
+Engineering handbook, real monorepo layout, Git/PR/CI and documentation rules.
+
+Acceptance: evidence-backed claims, clear unresolved items, consistency with affected pages, and independent review record.
+
+## Planned real product repository (separate)
+
+```text
+cognitive-ai-runtime/
+  apps/web/
+  apps/api/
+  services/runtime/
+  packages/contracts/
+  packages/shared/
+  domain-packs/
+  database/
+  infra/
+  tests/
+  docs/{architecture,adr,api,research,diagrams}/
+  academic/{proposal,thesis,reports,presentations,submissions}/
+  scripts/
+  .github/workflows/
+  .github/CODEOWNERS
+  .github/PULL_REQUEST_TEMPLATE.md
+  README.md, CONTRIBUTING.md, SECURITY.md, GOVERNANCE.md
+  .gitignore, .gitattributes, .editorconfig, .env.example
+```
+
+Candidate monorepo; create only needed directories. Main is permanent, short feature branches, reviewed PRs, CI and squash merges.

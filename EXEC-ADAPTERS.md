@@ -1,16 +1,13 @@
 # Agents & Runtime Adapters
 
-> **Page ID:** `EXEC-ADAPTERS` · **Type:** Element workspace · **Phase:** Design now  
-> **Status:** Not Started — scaffold; proposed role assignment only.
+> **Page ID:** `EXEC-ADAPTERS` · **Type:** Element workspace · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
 | Responsibility | Role |
 |---|---|
-| Owner | Backend Lead |
-| Contributors | Cybersecurity & Backend Engineer (Security Owner), DevOps Engineer (Infrastructure Owner) |
-| Reviewer | AI Engineer & Research Lead |
-| Last reviewed / role confirmation | TBD — confirm during team assignment |
-
-[Parent component](EXEC) · [Architecture map](ARCH)
+| Owner | BL — Backend Lead |
+| Contributors | DO, SEC |
+| Reviewer | AI — AI Engineer & Research Lead |
+| Actual assignment / review | TBD in Jira; confirm different people |
 
 ## Objective
 
@@ -20,17 +17,23 @@ Explore how external agents and runtimes can be integrated behind contracts.
 
 ### 1. Compare invocation and capability discovery approaches
 
+**Responsible role:** BL · **Reviewer:** AI
+
 Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
 
 _Working content: TBD._
 
 ### 2. Define adapter responsibilities and version limits
 
+**Responsible role:** DO · **Reviewer:** AI
+
 Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
 
 _Working content: TBD._
 
 ### 3. Identify cancellation and result semantics
+
+**Responsible role:** SEC · **Reviewer:** AI
 
 Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
 
@@ -76,10 +79,20 @@ Link evidence, alternatives and rationale; indicate whether a recommendation is 
 - [ ] Claims are evidence-backed; unknowns and design choices are marked.
 - [ ] The reviewer is a different person from the owner, and review scope is recorded.
 
-## Implementation & Jira (later)
+## Jira work & implementation handoff
 
-Use [Work Package & Jira Template](T-JIRA) only when the relevant design is agreed, or track a clearly scoped research spike. No Jira tickets created.
+Track scoped design/research work now in Jira; implementation requires an agreed design slice. Use [Work Package & Jira Template](WAYS#t-jira). No Jira tickets created.
 
 ## Design changes
 
 Record meaningful revisions here with date, reason and affected decisions; preserve superseded rationale.
+
+## Decision block
+
+If the originating question blocks a deliverable, record its ID, affected scope, owner, research/evidence link, Jira dependency, decision and unblock criteria in [Open Questions & Design Blockers](QUESTIONS). Do not mark starter questions as confirmed blockers without triage.
+
+## Review record
+
+| Version | Actual reviewer | Outcome | Changes / evidence |
+|---|---|---|---|
+| v0.1 | TBD | Not reviewed | TBD |

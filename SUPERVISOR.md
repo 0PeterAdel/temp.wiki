@@ -1,22 +1,21 @@
 # Supervisor Feedback
 
-> **Page ID:** `SUPERVISOR` · **Type:** Guide / working page · **Phase:** Design now  
-> **Status:** Not Started — scaffold; proposed role assignment only.
+> **Page ID:** `SUPERVISOR` · **Type:** Working page · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
 | Responsibility | Role |
 |---|---|
-| Owner | Product Owner |
-| Contributors | UI/UX Designer & Mobile (Design Owner), Scrum Master |
-| Reviewer | Technical Lead / Software Architect |
-| Last reviewed / role confirmation | TBD — confirm during team assignment |
-
-> **Objective:** Preserve supervisor feedback accurately and connect it to design changes and evidence.
+| Owner | PO — Product Owner |
+| Contributors | UX, SM |
+| Reviewer | TL — Technical Lead / Software Architect |
+| Actual assignment / review | TBD in Jira; confirm different people |
 
 ## How to complete this page
 
 Write in English. Replace prompts with actual findings; keep unresolved questions visible. Use short paragraphs, tables and diagrams only when they improve understanding. Label evidence, assumptions and proposals separately.
 
 ## Original feedback
+
+**Responsible role:** PO · **Reviewer:** TL. Confirm actual assignment in Jira.
 
 **Required work:** Record exact wording only when available; otherwise explicitly mark a paraphrase.
 
@@ -26,6 +25,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Interpretation & implications
 
+**Responsible role:** UX · **Reviewer:** TL. Confirm actual assignment in Jira.
+
 **Required work:** Distinguish team interpretation from supervisor statements.
 
 **Expected output / writing format:** Feedback ID / interpretation / affected components / questions.
@@ -33,6 +34,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 **Working content:** _To be developed by the owner and contributors._
 
 ## Response & evidence
+
+**Responsible role:** SM · **Reviewer:** TL. Confirm actual assignment in Jira.
 
 **Required work:** Describe proposed or agreed response and planned or actual proof separately.
 
@@ -49,4 +52,18 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Related pages
 
-[Team & Project Records](TEAM) · [Shift Core — Home](Home)
+[Team & Project Records](Home#06--team--governance) · [Shift Core — Home](Home)
+
+## Review record
+
+| Version | Actual reviewer | Outcome | Changes / evidence |
+|---|---|---|---|
+| v0.1 | TBD | Not reviewed | TBD |
+
+## Required final output
+
+**Accountable:** PO · **Contributors:** UX, SM · **Review:** TL.
+
+Original feedback, interpretation, affected requirements/design, response and evidence.
+
+Acceptance: evidence-backed claims, clear unresolved items, consistency with affected pages, and independent review record.

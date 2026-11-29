@@ -1,22 +1,21 @@
 # Results & Evidence
 
-> **Page ID:** `RESULTS` · **Type:** Guide / working page · **Phase:** Later — when evidence exists  
-> **Status:** Not Started — scaffold; proposed role assignment only.
+> **Page ID:** `RESULTS` · **Type:** Working page · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
 | Responsibility | Role |
 |---|---|
-| Owner | Backend Engineer (Data & Persistence Owner) |
-| Contributors | AI Engineer & Research Lead, DevOps Engineer (Infrastructure Owner), Backend Lead, Frontend Engineer (Frontend Owner), UI/UX Designer & Mobile (Design Owner) |
-| Reviewer | Cybersecurity & Backend Engineer (Security Owner) |
-| Last reviewed / role confirmation | TBD — confirm during team assignment |
-
-> **Objective:** Index actual results with provenance and limitations; do not report planned outcomes as observations.
+| Owner | BE — Backend Engineer (Data & Persistence Owner) |
+| Contributors | AI, BL, DO |
+| Reviewer | SEC — Cybersecurity & Backend Engineer (Security Owner) |
+| Actual assignment / review | TBD in Jira; confirm different people |
 
 ## How to complete this page
 
 Write in English. Replace prompts with actual findings; keep unresolved questions visible. Use short paragraphs, tables and diagrams only when they improve understanding. Label evidence, assumptions and proposals separately.
 
 ## Evidence register
+
+**Responsible role:** BE · **Reviewer:** SEC. Confirm actual assignment in Jira.
 
 **Required work:** Link versioned test runs, benchmark artifacts and actual outputs from the real repository.
 
@@ -26,6 +25,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Interpretation
 
+**Responsible role:** AI · **Reviewer:** SEC. Confirm actual assignment in Jira.
+
 **Required work:** Separate observed facts, interpretations and unsupported claims.
 
 **Expected output / writing format:** Finding / supporting evidence / limitation / design impact.
@@ -33,6 +34,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 **Working content:** _To be developed by the owner and contributors._
 
 ## Negative & inconclusive results
+
+**Responsible role:** BL · **Reviewer:** SEC. Confirm actual assignment in Jira.
 
 **Required work:** Preserve failed or inconclusive checks and follow-up questions.
 
@@ -49,4 +52,18 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Related pages
 
-[Testing & Evaluation](TEST) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
+[Testing & Evaluation](Home#05--testing--evaluation) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
+
+## Review record
+
+| Version | Actual reviewer | Outcome | Changes / evidence |
+|---|---|---|---|
+| v0.1 | TBD | Not reviewed | TBD |
+
+## Required final output
+
+**Accountable:** BE · **Contributors:** AI, BL, DO · **Review:** SEC.
+
+Evidence register and actual result tables with provenance, negative/inconclusive outcomes and limitations.
+
+Acceptance: evidence-backed claims, clear unresolved items, consistency with affected pages, and independent review record.

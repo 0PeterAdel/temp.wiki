@@ -1,176 +1,288 @@
-# Ownership Matrix
+# Roles & Ownership
 
-> **Page ID:** `OWNERSHIP` · **Type:** Guide / working page · **Phase:** Design now  
-> **Status:** Not Started — scaffold; proposed role assignment only.
+> **Page ID:** `OWNERSHIP` · **Type:** Working page · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
 | Responsibility | Role |
 |---|---|
-| Owner | Scrum Master |
-| Contributors | Product Owner, AI Engineer & Research Lead, Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner), Frontend Engineer (Frontend Owner), UI/UX Designer & Mobile (Design Owner) |
-| Reviewer | Technical Lead / Software Architect |
-| Last reviewed / role confirmation | TBD — confirm during team assignment |
+| Owner | SM — Scrum Master |
+| Contributors | TL, BE, FE, UX |
+| Reviewer | PO — Product Owner |
+| Actual assignment / review | TBD in Jira; confirm different people |
 
-> **Objective:** Provide a generated role-only map of every page with owners, contributors, reviewers and expected outputs.
+## Team structure
 
-## How to complete this page
+### How to complete this page
 
 Write in English. Replace prompts with actual findings; keep unresolved questions visible. Use short paragraphs, tables and diagrams only when they improve understanding. Label evidence, assumptions and proposals separately.
 
-## Page ownership index
+### Team model
 
-**Required work:** Use the generated table below; when adding or moving a page, update its metadata and regenerate the index.
+**Required work:** Distinguish Scrum accountabilities from engineering disciplines and page roles.
 
-**Expected output / writing format:** Page / owner / contributors / reviewer / phase.
-
-**Working content:** _To be developed by the owner and contributors._
-
-## Workload balancing
-
-**Required work:** Review role workload before assigning people; do not activate all pages at once.
-
-**Expected output / writing format:** Role / active pages / capacity / reassignment if agreed.
+**Expected output / writing format:** One team diagram / seven seat model.
 
 **Working content:** _To be developed by the owner and contributors._
 
-## Conflict handling
+### Role overlays
 
-**Required work:** Assign a different actual person for review; unresolved conflicts block acceptance, not exploration.
+**Required work:** Record proposed PO, SM and TL responsibilities without assuming appointments.
 
-**Expected output / writing format:** Page / conflict / substitute reviewer / decision.
+**Expected output / writing format:** Seat / engineering role / optional accountability / confirmation.
 
 **Working content:** _To be developed by the owner and contributors._
 
-## Review checklist
+### Collaboration
+
+**Required work:** Define shared research and peer review across disciplines.
+
+**Expected output / writing format:** Collaboration rule / example / escalation path.
+
+**Working content:** _To be developed by the owner and contributors._
+
+### Review checklist
 
 - [ ] All required outputs above are present or explicitly marked not applicable with a reason.
 - [ ] Claims are supported; proposed material and unknowns are marked.
 - [ ] A different person reviews the page, including relevant domain specialists if needed.
 - [ ] Links to impacted design, research and decisions are current.
 
-## Related pages
+### Related pages
 
-[Team & Ownership](ORG) · [Shift Core — Home](Home)
+[Team & Ownership](OWNERSHIP) · [Shift Core — Home](Home)
 
-## Initial role-only ownership index
+## Roles and responsibilities
 
-All assignments are proposals. Confirm actual assignees and capacity before activation.
+### How to complete this page
 
-| Page | Owner | Contributors | Reviewer | Phase |
-|---|---|---|---|---|
-| [Shift Core — Home](Home) | Product Owner | Scrum Master, Technical Lead / Software Architect | Frontend Engineer (Frontend Owner) | Start here |
-| [Project](PROJECT) | Product Owner | UI/UX Designer & Mobile (Design Owner), Backend Lead | Frontend Engineer (Frontend Owner) | Design now |
-| [System Design](DESIGN) | Technical Lead / Software Architect | Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner), DevOps Engineer (Infrastructure Owner), Frontend Engineer (Frontend Owner), UI/UX Designer & Mobile (Design Owner) | AI Engineer & Research Lead | Design now |
-| [Research & Decisions](RESEARCH) | AI Engineer & Research Lead | Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner), DevOps Engineer (Infrastructure Owner), Frontend Engineer (Frontend Owner), UI/UX Designer & Mobile (Design Owner) | Technical Lead / Software Architect | Design now |
-| [Development](DEVELOP) | Technical Lead / Software Architect | Backend Engineer (Data & Persistence Owner), Frontend Engineer (Frontend Owner), Cybersecurity & Backend Engineer (Security Owner), AI Engineer & Research Lead | DevOps Engineer (Infrastructure Owner) | Design now |
-| [Testing & Evaluation](TEST) | Backend Engineer (Data & Persistence Owner) | AI Engineer & Research Lead, Backend Lead, DevOps Engineer (Infrastructure Owner), Frontend Engineer (Frontend Owner), UI/UX Designer & Mobile (Design Owner) | Cybersecurity & Backend Engineer (Security Owner) | Design now |
-| [Team & Project Records](TEAM) | Scrum Master | Technical Lead / Software Architect, UI/UX Designer & Mobile (Design Owner) | Product Owner | Design now |
-| [Runtime Layers](LAYERS) | Technical Lead / Software Architect | Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner), DevOps Engineer (Infrastructure Owner), Frontend Engineer (Frontend Owner), UI/UX Designer & Mobile (Design Owner) | AI Engineer & Research Lead | Design now |
-| [Shared Components](SHARED) | Technical Lead / Software Architect | Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner), UI/UX Designer & Mobile (Design Owner) | AI Engineer & Research Lead | Design now |
-| [Cross-System Design](CROSS) | Technical Lead / Software Architect | Backend Engineer (Data & Persistence Owner), DevOps Engineer (Infrastructure Owner), UI/UX Designer & Mobile (Design Owner), Frontend Engineer (Frontend Owner), AI Engineer & Research Lead | Cybersecurity & Backend Engineer (Security Owner) | Design now |
-| [Task Creation](TASK) | Backend Engineer (Data & Persistence Owner) | UI/UX Designer & Mobile (Design Owner), Frontend Engineer (Frontend Owner), AI Engineer & Research Lead | Technical Lead / Software Architect | Design now |
-| [Task Input](TASK-INPUT) | UI/UX Designer & Mobile (Design Owner) | Frontend Engineer (Frontend Owner), AI Engineer & Research Lead | Backend Engineer (Data & Persistence Owner) | Design now |
-| [Task Identity](TASK-IDENTITY) | Backend Engineer (Data & Persistence Owner) | Cybersecurity & Backend Engineer (Security Owner) | Technical Lead / Software Architect | Design now |
-| [Initial Context](TASK-CONTEXT) | Backend Engineer (Data & Persistence Owner) | UI/UX Designer & Mobile (Design Owner), Cybersecurity & Backend Engineer (Security Owner) | AI Engineer & Research Lead | Design now |
-| [User Interaction](TASK-INTERACTION) | Frontend Engineer (Frontend Owner) | AI Engineer & Research Lead | UI/UX Designer & Mobile (Design Owner) | Design now |
-| [Task Analysis](ANALYSIS) | AI Engineer & Research Lead | Backend Engineer (Data & Persistence Owner), UI/UX Designer & Mobile (Design Owner), Frontend Engineer (Frontend Owner) | Technical Lead / Software Architect | Design now |
-| [Intent Understanding](ANALYSIS-INTENT) | AI Engineer & Research Lead | UI/UX Designer & Mobile (Design Owner), Backend Engineer (Data & Persistence Owner), Frontend Engineer (Frontend Owner) | Technical Lead / Software Architect | Design now |
-| [Requirements & Constraints](ANALYSIS-REQUIREMENTS) | AI Engineer & Research Lead | UI/UX Designer & Mobile (Design Owner), Backend Engineer (Data & Persistence Owner) | Technical Lead / Software Architect | Design now |
-| [Context Discovery](ANALYSIS-CONTEXT) | Backend Engineer (Data & Persistence Owner) | Cybersecurity & Backend Engineer (Security Owner) | AI Engineer & Research Lead | Design now |
-| [Uncertainty & Clarification](ANALYSIS-UNCERTAINTY) | UI/UX Designer & Mobile (Design Owner) | AI Engineer & Research Lead, Frontend Engineer (Frontend Owner), Cybersecurity & Backend Engineer (Security Owner) | Technical Lead / Software Architect | Design now |
-| [Task Planning](PLAN) | AI Engineer & Research Lead | Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner) | Technical Lead / Software Architect | Design now |
-| [Dynamic Task Decomposition](PLAN-DECOMPOSITION) | AI Engineer & Research Lead | Backend Engineer (Data & Persistence Owner), UI/UX Designer & Mobile (Design Owner) | Technical Lead / Software Architect | Design now |
-| [Dependencies & Ordering](PLAN-DEPENDENCIES) | Backend Lead | Backend Engineer (Data & Persistence Owner) | AI Engineer & Research Lead | Design now |
-| [Agent, Skill & Resource Selection](PLAN-RESOURCES) | AI Engineer & Research Lead | Cybersecurity & Backend Engineer (Security Owner), DevOps Engineer (Infrastructure Owner) | Technical Lead / Software Architect | Design now |
-| [Plan Validation & Acceptance](PLAN-VALIDATION) | Backend Lead | Cybersecurity & Backend Engineer (Security Owner), Backend Engineer (Data & Persistence Owner) | AI Engineer & Research Lead | Design now |
-| [Task Preparation](PREP) | Backend Lead | DevOps Engineer (Infrastructure Owner), AI Engineer & Research Lead, Backend Engineer (Data & Persistence Owner) | Cybersecurity & Backend Engineer (Security Owner) | Design now |
-| [Environment Readiness](PREP-READINESS) | DevOps Engineer (Infrastructure Owner) | Backend Lead, AI Engineer & Research Lead | Cybersecurity & Backend Engineer (Security Owner) | Design now |
-| [Resource Preparation](PREP-RESOURCES) | Backend Lead | DevOps Engineer (Infrastructure Owner), Backend Engineer (Data & Persistence Owner) | AI Engineer & Research Lead | Design now |
-| [Permissions & Isolation Preconditions](PREP-PERMISSIONS) | Cybersecurity & Backend Engineer (Security Owner) | DevOps Engineer (Infrastructure Owner) | Technical Lead / Software Architect | Design now |
-| [Preconditions & Handoff](PREP-PRECONDITIONS) | Backend Engineer (Data & Persistence Owner) | DevOps Engineer (Infrastructure Owner), AI Engineer & Research Lead | Technical Lead / Software Architect | Design now |
-| [Task Execution](EXEC) | AI Engineer & Research Lead | Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner), DevOps Engineer (Infrastructure Owner), Frontend Engineer (Frontend Owner) | Technical Lead / Software Architect | Design now |
-| [Execution Model & Boundaries](EXEC-MODEL) | AI Engineer & Research Lead | Frontend Engineer (Frontend Owner), Cybersecurity & Backend Engineer (Security Owner) | Technical Lead / Software Architect | Design now |
-| [Agents & Runtime Adapters](EXEC-ADAPTERS) | Backend Lead | Cybersecurity & Backend Engineer (Security Owner), DevOps Engineer (Infrastructure Owner) | AI Engineer & Research Lead | Design now |
-| [Tools & Permissions](EXEC-TOOLS) | Cybersecurity & Backend Engineer (Security Owner) | AI Engineer & Research Lead, DevOps Engineer (Infrastructure Owner) | Technical Lead / Software Architect | Design now |
-| [Execution Environment](EXEC-ENV) | DevOps Engineer (Infrastructure Owner) | Backend Lead, AI Engineer & Research Lead | Cybersecurity & Backend Engineer (Security Owner) | Design now |
-| [Execution State & Control](EXEC-STATE) | Backend Engineer (Data & Persistence Owner) | AI Engineer & Research Lead, DevOps Engineer (Infrastructure Owner) | Technical Lead / Software Architect | Design now |
-| [Outputs & Evidence](EXEC-OUTPUT) | Backend Engineer (Data & Persistence Owner) | AI Engineer & Research Lead, Backend Lead | Cybersecurity & Backend Engineer (Security Owner) | Design now |
-| [Execution Monitoring & User Interaction](EXEC-MONITOR) | Frontend Engineer (Frontend Owner) | Backend Engineer (Data & Persistence Owner), AI Engineer & Research Lead, Cybersecurity & Backend Engineer (Security Owner) | UI/UX Designer & Mobile (Design Owner) | Design now |
-| [Verification & Evaluation](VERIFY) | AI Engineer & Research Lead | Backend Engineer (Data & Persistence Owner), Backend Lead, Frontend Engineer (Frontend Owner) | Cybersecurity & Backend Engineer (Security Owner) | Design now |
-| [Evidence Model & Provenance](VERIFY-EVIDENCE) | Backend Engineer (Data & Persistence Owner) | AI Engineer & Research Lead, Backend Lead | Cybersecurity & Backend Engineer (Security Owner) | Design now |
-| [Independent Checks](VERIFY-CHECKS) | Cybersecurity & Backend Engineer (Security Owner) | AI Engineer & Research Lead, Backend Engineer (Data & Persistence Owner), Frontend Engineer (Frontend Owner) | Technical Lead / Software Architect | Design now |
-| [Evaluation Criteria](VERIFY-CRITERIA) | AI Engineer & Research Lead | UI/UX Designer & Mobile (Design Owner), Backend Engineer (Data & Persistence Owner) | Technical Lead / Software Architect | Design now |
-| [Verification Results](VERIFY-RESULTS) | AI Engineer & Research Lead | Backend Engineer (Data & Persistence Owner), Backend Lead | Cybersecurity & Backend Engineer (Security Owner) | Design now |
-| [Repair & Recovery](RECOVERY) | Backend Lead | Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner), DevOps Engineer (Infrastructure Owner) | AI Engineer & Research Lead | Design now |
-| [Failure Diagnosis](RECOVERY-DIAGNOSIS) | AI Engineer & Research Lead | Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner) | Technical Lead / Software Architect | Design now |
-| [Repair Strategies](RECOVERY-STRATEGY) | Backend Lead | Backend Engineer (Data & Persistence Owner) | AI Engineer & Research Lead | Design now |
-| [Recovery Limits](RECOVERY-LIMITS) | Cybersecurity & Backend Engineer (Security Owner) | AI Engineer & Research Lead, DevOps Engineer (Infrastructure Owner) | Technical Lead / Software Architect | Design now |
-| [Escalation & Human Decisions](RECOVERY-ESCALATION) | UI/UX Designer & Mobile (Design Owner) | AI Engineer & Research Lead, Frontend Engineer (Frontend Owner), Cybersecurity & Backend Engineer (Security Owner) | Technical Lead / Software Architect | Design now |
-| [Completion Gate](GATE) | Backend Engineer (Data & Persistence Owner) | AI Engineer & Research Lead, Cybersecurity & Backend Engineer (Security Owner) | Technical Lead / Software Architect | Design now |
-| [Completion Criteria](GATE-CRITERIA) | AI Engineer & Research Lead | Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner) | Technical Lead / Software Architect | Design now |
-| [Decision Authority](GATE-AUTHORITY) | Backend Engineer (Data & Persistence Owner) | AI Engineer & Research Lead, Cybersecurity & Backend Engineer (Security Owner) | Technical Lead / Software Architect | Design now |
-| [Completion Outcomes](GATE-OUTCOMES) | Backend Engineer (Data & Persistence Owner) | UI/UX Designer & Mobile (Design Owner), Frontend Engineer (Frontend Owner) | AI Engineer & Research Lead | Design now |
-| [Experience Management](EXP) | AI Engineer & Research Lead | Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner) | Technical Lead / Software Architect | Design now |
-| [Experience Model](EXP-MODEL) | AI Engineer & Research Lead | Backend Engineer (Data & Persistence Owner) | Technical Lead / Software Architect | Design now |
-| [Experience Trust](EXP-TRUST) | Cybersecurity & Backend Engineer (Security Owner) | Backend Engineer (Data & Persistence Owner), Backend Lead | AI Engineer & Research Lead | Design now |
-| [Experience Promotion](EXP-PROMOTION) | AI Engineer & Research Lead | Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner) | Technical Lead / Software Architect | Design now |
-| [Retrieval & Reuse](EXP-REUSE) | AI Engineer & Research Lead | Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner), Frontend Engineer (Frontend Owner) | Technical Lead / Software Architect | Design now |
-| [Ask & Decide](ASK) | UI/UX Designer & Mobile (Design Owner) | AI Engineer & Research Lead, Frontend Engineer (Frontend Owner), Cybersecurity & Backend Engineer (Security Owner) | Technical Lead / Software Architect | Design now |
-| [Clarification](ASK-CLARIFY) | UI/UX Designer & Mobile (Design Owner) | Frontend Engineer (Frontend Owner), Backend Engineer (Data & Persistence Owner) | AI Engineer & Research Lead | Design now |
-| [Approval & Authorization](ASK-APPROVAL) | Cybersecurity & Backend Engineer (Security Owner) | UI/UX Designer & Mobile (Design Owner), AI Engineer & Research Lead | Technical Lead / Software Architect | Design now |
-| [Decision Context](ASK-DECISION) | AI Engineer & Research Lead | UI/UX Designer & Mobile (Design Owner), Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner) | Technical Lead / Software Architect | Design now |
-| [Policy, Knowledge & Memory](PKM) | AI Engineer & Research Lead | Backend Engineer (Data & Persistence Owner), Backend Lead | Cybersecurity & Backend Engineer (Security Owner) | Design now |
-| [Policies & Constraints](PKM-POLICY) | Cybersecurity & Backend Engineer (Security Owner) | AI Engineer & Research Lead, DevOps Engineer (Infrastructure Owner) | Technical Lead / Software Architect | Design now |
-| [Knowledge Sources](PKM-KNOWLEDGE) | AI Engineer & Research Lead | Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner), Frontend Engineer (Frontend Owner) | Technical Lead / Software Architect | Design now |
-| [Memory Model](PKM-MEMORY) | Backend Engineer (Data & Persistence Owner) | Cybersecurity & Backend Engineer (Security Owner), Backend Lead | AI Engineer & Research Lead | Design now |
-| [Retrieval & Context Assembly](PKM-RETRIEVAL) | AI Engineer & Research Lead | Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner) | Technical Lead / Software Architect | Design now |
-| [Data & Storage](DATA) | Backend Engineer (Data & Persistence Owner) | AI Engineer & Research Lead, Cybersecurity & Backend Engineer (Security Owner), DevOps Engineer (Infrastructure Owner) | Technical Lead / Software Architect | Design now |
-| [Conceptual Data Model](DATA-MODEL) | Backend Engineer (Data & Persistence Owner) | AI Engineer & Research Lead, Cybersecurity & Backend Engineer (Security Owner) | Technical Lead / Software Architect | Design now |
-| [Data Lifecycle & Retention](DATA-LIFECYCLE) | Backend Engineer (Data & Persistence Owner) | AI Engineer & Research Lead, DevOps Engineer (Infrastructure Owner) | Cybersecurity & Backend Engineer (Security Owner) | Design now |
-| [Consistency & Storage Boundaries](DATA-CONSISTENCY) | Backend Lead | DevOps Engineer (Infrastructure Owner), Cybersecurity & Backend Engineer (Security Owner) | Backend Engineer (Data & Persistence Owner) | Design now |
-| [Security & Trust](TRUST) | Cybersecurity & Backend Engineer (Security Owner) | DevOps Engineer (Infrastructure Owner), AI Engineer & Research Lead, Backend Engineer (Data & Persistence Owner) | Technical Lead / Software Architect | Design now |
-| [Threat Model & Trust Boundaries](TRUST-THREATS) | Cybersecurity & Backend Engineer (Security Owner) | AI Engineer & Research Lead, DevOps Engineer (Infrastructure Owner) | Technical Lead / Software Architect | Design now |
-| [Identity & Authorization](TRUST-IDENTITY) | Cybersecurity & Backend Engineer (Security Owner) | Backend Engineer (Data & Persistence Owner), UI/UX Designer & Mobile (Design Owner) | Technical Lead / Software Architect | Design now |
-| [Isolation & Safety Controls](TRUST-ISOLATION) | Cybersecurity & Backend Engineer (Security Owner) | AI Engineer & Research Lead, Backend Lead | DevOps Engineer (Infrastructure Owner) | Design now |
-| [User Experience](UXD) | UI/UX Designer & Mobile (Design Owner) | AI Engineer & Research Lead, Product Owner, Backend Engineer (Data & Persistence Owner) | Frontend Engineer (Frontend Owner) | Design now |
-| [User Journeys & Information Architecture](UXD-JOURNEYS) | UI/UX Designer & Mobile (Design Owner) | Product Owner, AI Engineer & Research Lead | Frontend Engineer (Frontend Owner) | Design now |
-| [Interaction & State Design](UXD-INTERACTIONS) | Frontend Engineer (Frontend Owner) | Backend Engineer (Data & Persistence Owner), AI Engineer & Research Lead | UI/UX Designer & Mobile (Design Owner) | Design now |
-| [Frontend Concept & Integration](UXD-FRONTEND) | Frontend Engineer (Frontend Owner) | UI/UX Designer & Mobile (Design Owner), Backend Engineer (Data & Persistence Owner) | Technical Lead / Software Architect | Design now |
-| [Infrastructure & Deployment](INFRA) | DevOps Engineer (Infrastructure Owner) | Backend Lead, Backend Engineer (Data & Persistence Owner), AI Engineer & Research Lead | Cybersecurity & Backend Engineer (Security Owner) | Design now |
-| [Environment & Deployment Topology](INFRA-TOPOLOGY) | DevOps Engineer (Infrastructure Owner) | Cybersecurity & Backend Engineer (Security Owner), Backend Engineer (Data & Persistence Owner) | Technical Lead / Software Architect | Design now |
-| [Observability & Operations](INFRA-OPERATIONS) | DevOps Engineer (Infrastructure Owner) | Backend Engineer (Data & Persistence Owner), Frontend Engineer (Frontend Owner) | Cybersecurity & Backend Engineer (Security Owner) | Design now |
-| [Delivery & Environment Reproducibility](INFRA-DELIVERY) | DevOps Engineer (Infrastructure Owner) | Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner) | Technical Lead / Software Architect | Design now |
-| [Team & Ownership](ORG) | Scrum Master | Technical Lead / Software Architect, Backend Lead, Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner), Frontend Engineer (Frontend Owner), UI/UX Designer & Mobile (Design Owner) | Product Owner | Design now |
-| [Project Overview](OVERVIEW) | Product Owner | UI/UX Designer & Mobile (Design Owner), Backend Lead | Frontend Engineer (Frontend Owner) | Design now |
-| [Problem & Vision](VISION) | Product Owner | UI/UX Designer & Mobile (Design Owner), Cybersecurity & Backend Engineer (Security Owner) | Technical Lead / Software Architect | Design now |
-| [Requirements & Scope](SCOPE) | Product Owner | UI/UX Designer & Mobile (Design Owner), Cybersecurity & Backend Engineer (Security Owner) | Technical Lead / Software Architect | Design now |
-| [Use Cases & Scenarios](USECASES) | UI/UX Designer & Mobile (Design Owner) | Product Owner, AI Engineer & Research Lead, Backend Engineer (Data & Persistence Owner) | Frontend Engineer (Frontend Owner) | Design now |
-| [Architecture Overview](ARCH) | Technical Lead / Software Architect | Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner), DevOps Engineer (Infrastructure Owner), Frontend Engineer (Frontend Owner), UI/UX Designer & Mobile (Design Owner) | AI Engineer & Research Lead | Design now |
-| [System Workflow](WORKFLOW) | AI Engineer & Research Lead | Backend Engineer (Data & Persistence Owner), UI/UX Designer & Mobile (Design Owner), Cybersecurity & Backend Engineer (Security Owner), Frontend Engineer (Frontend Owner) | Technical Lead / Software Architect | Design now |
-| [Open Questions](QUESTIONS) | AI Engineer & Research Lead | Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner), DevOps Engineer (Infrastructure Owner), Frontend Engineer (Frontend Owner), UI/UX Designer & Mobile (Design Owner) | Technical Lead / Software Architect | Design now |
-| [Research Library](LIBRARY) | AI Engineer & Research Lead | Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner), DevOps Engineer (Infrastructure Owner), Frontend Engineer (Frontend Owner), UI/UX Designer & Mobile (Design Owner) | Technical Lead / Software Architect | Design now |
-| [Decision Log](DECISIONS) | Technical Lead / Software Architect | Product Owner, AI Engineer & Research Lead, Backend Engineer (Data & Persistence Owner), DevOps Engineer (Infrastructure Owner), Frontend Engineer (Frontend Owner), UI/UX Designer & Mobile (Design Owner) | Cybersecurity & Backend Engineer (Security Owner) | Design now |
-| [Technical Architecture](TECHARCH) | Technical Lead / Software Architect | AI Engineer & Research Lead, Backend Engineer (Data & Persistence Owner), DevOps Engineer (Infrastructure Owner), Frontend Engineer (Frontend Owner) | Cybersecurity & Backend Engineer (Security Owner) | Later — after relevant concept review |
-| [Technology Stack](STACK) | Technical Lead / Software Architect | AI Engineer & Research Lead, Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner), Frontend Engineer (Frontend Owner) | DevOps Engineer (Infrastructure Owner) | Later — after constraints known |
-| [Repository & Engineering Guide](REPO) | Backend Lead | Cybersecurity & Backend Engineer (Security Owner), Frontend Engineer (Frontend Owner), AI Engineer & Research Lead | DevOps Engineer (Infrastructure Owner) | Later — foundation when needed |
-| [Development Roadmap](ROADMAP) | Product Owner | Scrum Master, DevOps Engineer (Infrastructure Owner), Frontend Engineer (Frontend Owner), UI/UX Designer & Mobile (Design Owner) | Technical Lead / Software Architect | Later — plan by maturity |
-| [Work Breakdown & Jira](JIRA) | Product Owner | Scrum Master, Backend Engineer (Data & Persistence Owner), DevOps Engineer (Infrastructure Owner), Frontend Engineer (Frontend Owner), Cybersecurity & Backend Engineer (Security Owner), UI/UX Designer & Mobile (Design Owner) | Technical Lead / Software Architect | Later — only for sufficiently agreed design |
-| [Testing Strategy](TESTSTRAT) | Backend Engineer (Data & Persistence Owner) | Backend Lead, AI Engineer & Research Lead, DevOps Engineer (Infrastructure Owner), Frontend Engineer (Frontend Owner), UI/UX Designer & Mobile (Design Owner) | Cybersecurity & Backend Engineer (Security Owner) | Design now — develop in parallel |
-| [Research Evaluation](RESEVAL) | AI Engineer & Research Lead | Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner), Frontend Engineer (Frontend Owner), DevOps Engineer (Infrastructure Owner), UI/UX Designer & Mobile (Design Owner) | Technical Lead / Software Architect | Design now — protocol before results |
-| [Results & Evidence](RESULTS) | Backend Engineer (Data & Persistence Owner) | AI Engineer & Research Lead, DevOps Engineer (Infrastructure Owner), Backend Lead, Frontend Engineer (Frontend Owner), UI/UX Designer & Mobile (Design Owner) | Cybersecurity & Backend Engineer (Security Owner) | Later — when evidence exists |
-| [Meeting Notes](MEETINGS) | Scrum Master | Technical Lead / Software Architect, Backend Lead, Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner), Frontend Engineer (Frontend Owner), UI/UX Designer & Mobile (Design Owner) | Product Owner | Design now |
-| [Supervisor Feedback](SUPERVISOR) | Product Owner | UI/UX Designer & Mobile (Design Owner), Scrum Master | Technical Lead / Software Architect | Design now |
-| [Academic Deliverables](ACADEMIC) | Product Owner | UI/UX Designer & Mobile (Design Owner), Scrum Master, Backend Engineer (Data & Persistence Owner) | Technical Lead / Software Architect | Design now — as requirements arrive |
-| [Team Structure](TEAMSTRUCT) | Scrum Master | Technical Lead / Software Architect | Product Owner | Design now |
-| [Roles & Responsibilities](ROLES) | Scrum Master | Technical Lead / Software Architect, Backend Lead, Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner), Frontend Engineer (Frontend Owner), UI/UX Designer & Mobile (Design Owner) | Product Owner | Design now |
-| [Team Members](MEMBERS) | Scrum Master | Technical Lead / Software Architect | Product Owner | Design now |
-| [Ownership Matrix](OWNERSHIP) | Scrum Master | Product Owner, AI Engineer & Research Lead, Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner), Frontend Engineer (Frontend Owner), UI/UX Designer & Mobile (Design Owner) | Technical Lead / Software Architect | Design now |
-| [Ways of Working](WAYS) | Scrum Master | Technical Lead / Software Architect, Backend Lead, Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner), Frontend Engineer (Frontend Owner), UI/UX Designer & Mobile (Design Owner) | Product Owner | Design now |
-| [Writing Templates](TEMPLATES) | Scrum Master | AI Engineer & Research Lead, Backend Engineer (Data & Persistence Owner), UI/UX Designer & Mobile (Design Owner) | Technical Lead / Software Architect | Reference |
-| [Component Page Template](T-COMP) | Technical Lead / Software Architect | Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner), DevOps Engineer (Infrastructure Owner), UI/UX Designer & Mobile (Design Owner) | AI Engineer & Research Lead | Reference |
-| [Element Page Template](T-ELEM) | Backend Lead | Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner), DevOps Engineer (Infrastructure Owner), UI/UX Designer & Mobile (Design Owner) | AI Engineer & Research Lead | Reference |
-| [Research Note Template](T-RQ) | AI Engineer & Research Lead | Backend Engineer (Data & Persistence Owner), Cybersecurity & Backend Engineer (Security Owner), Frontend Engineer (Frontend Owner) | Technical Lead / Software Architect | Reference |
-| [Decision Record Template](T-DEC) | Technical Lead / Software Architect | Cybersecurity & Backend Engineer (Security Owner) | AI Engineer & Research Lead | Reference |
-| [Meeting Note Template](T-MTG) | Scrum Master | Technical Lead / Software Architect | Product Owner | Reference |
-| [Work Package & Jira Template](T-JIRA) | Product Owner | Scrum Master | Technical Lead / Software Architect | Reference |
-| [Example Research Note — Agent vs Runtime](RQ-EXEC-001) | AI Engineer & Research Lead | Frontend Engineer (Frontend Owner), Cybersecurity & Backend Engineer (Security Owner) | Technical Lead / Software Architect | Design now |
-| [Example Decision Record — Execution Boundary](DEC-EXAMPLE) | Technical Lead / Software Architect | Cybersecurity & Backend Engineer (Security Owner), Frontend Engineer (Frontend Owner) | AI Engineer & Research Lead | Design now |
+Write in English. Replace prompts with actual findings; keep unresolved questions visible. Use short paragraphs, tables and diagrams only when they improve understanding. Label evidence, assumptions and proposals separately.
+
+### Product & process
+
+**Required work:** Define PO priorities and SM facilitation, without task assignment hierarchy.
+
+**Expected output / writing format:** Role / accountability / decisions / limits.
+
+**Working content:** _To be developed by the owner and contributors._
+
+### Technical leadership
+
+**Required work:** Define TL, AI & Research Lead, Backend Lead and specialist ownership.
+
+**Expected output / writing format:** Role / responsibilities / consultation / boundaries.
+
+**Working content:** _To be developed by the owner and contributors._
+
+### Page ownership
+
+**Required work:** Define Owner, Contributor, Reviewer and Research Lead as per-page duties; no additional jobs.
+
+**Expected output / writing format:** Responsibility / expected action / completion criterion.
+
+**Working content:** _To be developed by the owner and contributors._
+
+### Review checklist
+
+- [ ] All required outputs above are present or explicitly marked not applicable with a reason.
+- [ ] Claims are supported; proposed material and unknowns are marked.
+- [ ] A different person reviews the page, including relevant domain specialists if needed.
+- [ ] Links to impacted design, research and decisions are current.
+
+### Related pages
+
+[Team & Ownership](OWNERSHIP) · [Shift Core — Home](Home)
+
+### Role charter — proposed baseline
+
+| Role | Accountability | Boundaries |
+|---|---|---|
+| Product Owner | Product goal, value, scope, priority and stakeholder communication | Does not unilaterally choose technical implementation |
+| Scrum Master | Team effectiveness, facilitation, impediments and process improvement | Not a line manager or task dispatcher |
+| Technical Lead / Software Architect | Coordinate architecture consistency, integration and technical review | Consult affected disciplines; no self-approval |
+| AI Engineer & Research Lead | Cognitive runtime, agents, planning, memory, research methodology | Research participation is open to all roles |
+| Backend Lead | Backend boundaries, APIs, lifecycle and contracts | Coordinate with architecture, security and data owners |
+| Backend Engineer (Data & Persistence Owner) | Data, state, consistency and integration | Consult specialists on trust and AI semantics |
+| Cybersecurity & Backend Engineer (Security Owner) | Threats, permissions, identity, trust and isolation | Work with DevOps and engineering owners |
+| DevOps Engineer (Infrastructure Owner) | Environments, CI/CD, observability and deployment | SM only if separately agreed |
+| Frontend Engineer (Frontend Owner) | Client architecture, integration and UI behavior | User experience co-designed with UX |
+| UI/UX Designer & Mobile (Design Owner) | User research, journeys, design and prototypes | Coordinate with product and frontend |
+
+### Decision authority
+
+Product scope and priorities: PO. Process: SM facilitates team agreement. Cross-component architecture: TL coordinates review with affected owners; product impact requires PO review. Specialist decisions: relevant owner plus qualified peer review. Technical implementation: developers collaborate. Critical security decisions require Security Owner involvement; do not let a single person approve their own design. Testing is shared; Backend Engineer coordinates product testing strategy, AI & Research Lead coordinates research evaluation, and independent reviewers verify critical evidence. These are proposed responsibility rules, not appointments.
+
+## Team members
+
+### How to complete this page
+
+Write in English. Replace prompts with actual findings; keep unresolved questions visible. Use short paragraphs, tables and diagrams only when they improve understanding. Label evidence, assumptions and proposals separately.
+
+### Seven seats
+
+**Required work:** Record seven engineering roles with proposed PO/TL overlays and conditional SM candidate.
+
+**Expected output / writing format:** Seat ID / role / additional accountability / assignment status.
+
+**Working content:** _To be developed by the owner and contributors._
+
+### Capacity
+
+**Required work:** Record available capacity or constraints only after agreement.
+
+**Expected output / writing format:** Seat / availability / capacity note.
+
+**Working content:** _To be developed by the owner and contributors._
+
+### Review separation
+
+**Required work:** Check that owner and reviewer are different people even if they wear different role hats.
+
+**Expected output / writing format:** Page / owner seat / reviewer seat / conflict resolution.
+
+**Working content:** _To be developed by the owner and contributors._
+
+### Review checklist
+
+- [ ] All required outputs above are present or explicitly marked not applicable with a reason.
+- [ ] Claims are supported; proposed material and unknowns are marked.
+- [ ] A different person reviews the page, including relevant domain specialists if needed.
+- [ ] Links to impacted design, research and decisions are current.
+
+### Related pages
+
+[Team & Ownership](OWNERSHIP) · [Shift Core — Home](Home)
+
+### Proposed seven-seat model (no personal names)
+
+| Seat | Engineering role | Overlay / scope |
+|---|---|---|
+| 1 | AI Engineer & Research Lead | Product Owner — proposed |
+| 2 | Backend Lead | Technical Lead / Software Architect — proposed |
+| 3 | Backend Engineer (Data & Persistence Owner) | Data & Persistence Owner |
+| 4 | Cybersecurity & Backend Engineer (Security Owner) | Security Owner |
+| 5 | DevOps Engineer (Infrastructure Owner) | Scrum Master candidate only; confirm capacity and fit |
+| 6 | Frontend Engineer (Frontend Owner) | Frontend Owner |
+| 7 | UI/UX Designer & Mobile (Design Owner) | Design Owner |
+
+PO and AI are one proposed seat, TL and BL one proposed seat; SM may be reassigned. Reviewers must be different actual people. Do not treat a different role label as independent review.
+
+## Review independence
+
+Proposed seven seats: PO+AI, TL+BL, BE, SEC, DO+SM, FE, UX. Confirm actual people before assignment; no self-review or co-author approval. Role aliases sharing a seat are not separate people.
+
+- **PO** — Product Owner
+- **SM** — Scrum Master
+- **TL** — Technical Lead / Software Architect
+- **AI** — AI Engineer & Research Lead
+- **BL** — Backend Lead
+- **BE** — Backend Engineer (Data & Persistence Owner)
+- **SEC** — Cybersecurity & Backend Engineer (Security Owner)
+- **DO** — DevOps Engineer (Infrastructure Owner)
+- **FE** — Frontend Engineer (Frontend Owner)
+- **UX** — UI/UX Designer & Mobile (Design Owner)
+
+## Ownership matrix
+
+| Workspace / element | Owner | Contributors | Reviewer |
+|---|---|---|---|
+| [Shift Core — Master Wiki v2.0](Home) | PO | SM, TL | FE |
+| [Project Overview](OVERVIEW) | PO | UX | TL |
+| [Problem & Vision](VISION) | AI | BE, FE | BL |
+| [Requirements & Scope](SCOPE) | PO | BE, SEC, UX | BL |
+| [Use Cases & Scenarios](USECASES) | UX | FE, BE | PO |
+| [System Architecture](ARCH) | TL | AI, DO, SEC | BE |
+| [System Workflow](WORKFLOW) | BL | AI, BE | FE |
+| [End-to-End Scenarios](SCENARIOS) | AI | BE, FE, UX | TL |
+| [System Models & Diagrams](MODELS) | TL | BE, SEC, DO, UX | AI |
+| [Task Creation](TASK) | BL | BE, UX, FE | SEC |
+| [Task Analysis](ANALYSIS) | AI | BE, UX | TL |
+| [Task Planning](PLAN) | AI | BL, BE | SEC |
+| [Task Preparation](PREP) | DO | BL, BE, SEC | AI |
+| [Task Execution](EXEC) | AI | BE, SEC, DO, FE | TL |
+| [Verification & Evaluation](VERIFY) | SEC | AI, BE | TL |
+| [Repair & Recovery](RECOVERY) | BE | AI, SEC, UX | TL |
+| [Completion Gate](GATE) | BL | AI, BE | SEC |
+| [Experience Management](EXP) | AI | BE, SEC | TL |
+| [Ask & Decide](ASK) | UX | AI, SEC, FE | TL |
+| [Policy, Knowledge & Memory](PKM) | AI | SEC, BE | TL |
+| [Data & Storage](DATA) | BE | AI, SEC | TL |
+| [Security & Trust](TRUST) | SEC | DO, BE | TL |
+| [User Experience](UXD) | UX | FE, BE | PO |
+| [Infrastructure & Deployment](INFRA) | DO | SEC | TL |
+| [Open Questions & Design Blockers](QUESTIONS) | SM | AI, BE, SEC, FE, UX | TL |
+| [Research Library](LIBRARY) | AI | BE, SEC, FE, UX | TL |
+| [Architecture Decision Log](DECISIONS) | TL | AI, BE, DO | SEC |
+| [Technical Architecture](TECHARCH) | TL | AI, BE, DO | SEC |
+| [Technology Stack](STACK) | TL | AI, BE, DO | SEC |
+| [Repository & Engineering Guide](REPO) | BL | DO, FE, SEC | AI |
+| [Roadmap & Jira](ROADMAP) | PO | SM | BL |
+| [Testing Strategy](TESTSTRAT) | BL | BE, DO, FE, SEC | AI |
+| [Research Evaluation](RESEVAL) | AI | BE, SEC, FE | TL |
+| [Results & Evidence](RESULTS) | BE | AI, BL, DO | SEC |
+| [Roles & Ownership](OWNERSHIP) | SM | TL, BE, FE, UX | PO |
+| [Ways of Working & Templates](WAYS) | SM | PO, BE, UX | TL |
+| [Meeting Notes](MEETINGS) | SM | BE, FE | PO |
+| [Supervisor Feedback](SUPERVISOR) | PO | UX, SM | TL |
+| [Graduation Project Book](ACADEMIC) | PO | UX, SM, BE | TL |
+| [Task Input](TASK#task-input) | UX | FE, BE | BL |
+| [Task Identity](TASK#task-identity) | BE | BL | SEC |
+| [Initial Context](TASK#task-context) | BE | AI, SEC | BL |
+| [User Interaction](TASK#task-interaction) | FE | UX | BE |
+| [Intent Understanding](ANALYSIS#analysis-intent) | AI | UX, FE | TL |
+| [Requirements & Constraints](ANALYSIS#analysis-requirements) | AI | BE, UX | BL |
+| [Context Discovery](ANALYSIS#analysis-context) | BE | SEC | AI |
+| [Uncertainty & Clarification](ANALYSIS#analysis-uncertainty) | UX | AI, FE | TL |
+| [Dynamic Task Decomposition](PLAN-DECOMPOSITION) | AI | BE, FE | TL |
+| [Dependencies & Ordering](PLAN#plan-dependencies) | BL | BE | AI |
+| [Agent, Skill & Resource Selection](PLAN#plan-resources) | AI | SEC, DO | TL |
+| [Plan Validation & Acceptance](PLAN#plan-validation) | BL | BE, SEC | AI |
+| [Environment Readiness](PREP#prep-readiness) | DO | BE | SEC |
+| [Resource Preparation](PREP#prep-resources) | BL | DO | AI |
+| [Permissions & Isolation Preconditions](PREP#prep-permissions) | SEC | DO | TL |
+| [Preconditions & Handoff](PREP#prep-preconditions) | BE | DO | TL |
+| [Execution Model & Boundaries](EXEC-MODEL) | AI | FE, SEC | TL |
+| [Agents & Runtime Adapters](EXEC-ADAPTERS) | BL | DO, SEC | AI |
+| [Tools & Permissions](EXEC#exec-tools) | SEC | AI, DO | TL |
+| [Execution Environment](EXEC-ENV) | DO | BL, AI | SEC |
+| [Execution State & Control](EXEC-STATE) | BE | AI, DO | TL |
+| [Outputs & Evidence](EXEC#exec-output) | BE | AI, BL | SEC |
+| [Execution Monitoring & User Interaction](EXEC#exec-monitor) | FE | BE, AI | UX |
+| [Evidence Model & Provenance](VERIFY#verify-evidence) | BE | AI | SEC |
+| [Independent Checks](VERIFY-CHECKS) | SEC | AI, BE | TL |
+| [Evaluation Criteria](VERIFY#verify-criteria) | AI |  | TL |
+| [Verification Results](VERIFY#verify-results) | AI | BE | SEC |
+| [Failure Diagnosis](RECOVERY#recovery-diagnosis) | AI | BE | TL |
+| [Repair Strategies](RECOVERY#recovery-strategy) | BL | BE, SEC | AI |
+| [Recovery Limits](RECOVERY#recovery-limits) | SEC | DO | TL |
+| [Escalation & Human Decisions](RECOVERY#recovery-escalation) | UX | AI, FE | TL |
+| [Completion Criteria](GATE#gate-criteria) | AI | BE | TL |
+| [Decision Authority](GATE#gate-authority) | BE | AI, SEC | TL |
+| [Completion Outcomes](GATE#gate-outcomes) | BE | UX, FE | AI |
+| [Experience Model](EXP#exp-model) | AI | BE | TL |
+| [Experience Trust](EXP-TRUST) | SEC | BE | AI |
+| [Experience Promotion](EXP#exp-promotion) | AI | SEC, BE | TL |
+| [Retrieval & Reuse](EXP#exp-reuse) | AI | BE, FE | TL |
+| [Clarification](ASK#ask-clarify) | UX | FE | AI |
+| [Approval & Authorization](ASK#ask-approval) | SEC | UX, BE | TL |
+| [Decision Context](ASK#ask-decision) | AI | BE, UX | TL |
+| [Policies & Constraints](PKM#pkm-policy) | SEC | AI, BE | TL |
+| [Knowledge Sources](PKM#pkm-knowledge) | AI | SEC, BE | TL |
+| [Memory Model](PKM#pkm-memory) | BE | SEC | AI |
+| [Retrieval & Context Assembly](PKM-RETRIEVAL) | AI | BE, SEC | TL |
+| [Conceptual Data Model](DATA#data-model) | BE | AI | TL |
+| [Data Lifecycle & Retention](DATA#data-lifecycle) | BE | DO | SEC |
+| [Consistency & Storage Boundaries](DATA#data-consistency) | BL | DO | BE |
+| [Threat Model & Trust Boundaries](TRUST#trust-threats) | SEC | BE, DO | TL |
+| [Identity & Authorization](TRUST#trust-identity) | SEC | BE | TL |
+| [Isolation & Safety Controls](TRUST#trust-isolation) | SEC | BE, AI | DO |
+| [User Journeys & Information Architecture](UXD#uxd-journeys) | UX | AI, BE | FE |
+| [Interaction & State Design](UXD#uxd-interactions) | FE | AI, BE | UX |
+| [Frontend Concept & Integration](UXD#uxd-frontend) | FE | UX | TL |
+| [Environment & Deployment Topology](INFRA#infra-topology) | DO | SEC | TL |
+| [Observability & Operations](INFRA#infra-operations) | DO | BE, FE | SEC |
+| [Delivery & Environment Reproducibility](INFRA#infra-delivery) | DO |  | TL |
+
+## Review record
+
+| Version | Actual reviewer | Outcome | Changes / evidence |
+|---|---|---|---|
+| v0.1 | TBD | Not reviewed | TBD |

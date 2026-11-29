@@ -1,22 +1,21 @@
 # Requirements & Scope
 
-> **Page ID:** `SCOPE` · **Type:** Guide / working page · **Phase:** Design now  
-> **Status:** Not Started — scaffold; proposed role assignment only.
+> **Page ID:** `SCOPE` · **Type:** Working page · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
 | Responsibility | Role |
 |---|---|
-| Owner | Product Owner |
-| Contributors | UI/UX Designer & Mobile (Design Owner), Cybersecurity & Backend Engineer (Security Owner) |
-| Reviewer | Technical Lead / Software Architect |
-| Last reviewed / role confirmation | TBD — confirm during team assignment |
-
-> **Objective:** Set the boundaries and product requirements that guide architecture without freezing premature technical decisions.
+| Owner | PO — Product Owner |
+| Contributors | BE, SEC, UX |
+| Reviewer | BL — Backend Lead |
+| Actual assignment / review | TBD in Jira; confirm different people |
 
 ## How to complete this page
 
 Write in English. Replace prompts with actual findings; keep unresolved questions visible. Use short paragraphs, tables and diagrams only when they improve understanding. Label evidence, assumptions and proposals separately.
 
 ## Functional requirements
+
+**Responsible role:** PO · **Reviewer:** BL. Confirm actual assignment in Jira.
 
 **Required work:** Give each requirement a stable ID and state the user outcome, not a framework choice.
 
@@ -26,6 +25,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Quality requirements
 
+**Responsible role:** BE · **Reviewer:** BL. Confirm actual assignment in Jira.
+
 **Required work:** Discuss reliability, security, usability, traceability and operating constraints; avoid unsupported targets.
 
 **Expected output / writing format:** Quality attribute / target or TBD / verification approach.
@@ -34,6 +35,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## MVP & exclusions
 
+**Responsible role:** SEC · **Reviewer:** BL. Confirm actual assignment in Jira.
+
 **Required work:** Identify proposed minimum demonstrable scope and what is deferred; obtain PO agreement.
 
 **Expected output / writing format:** Capability / in or out / rationale / status.
@@ -41,6 +44,8 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 **Working content:** _To be developed by the owner and contributors._
 
 ## Assumptions & dependencies
+
+**Responsible role:** UX · **Reviewer:** BL. Confirm actual assignment in Jira.
 
 **Required work:** Surface domain assumptions, data availability and external runtime constraints.
 
@@ -57,4 +62,18 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Related pages
 
-[Project](PROJECT) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
+[Project](Home#01--project) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
+
+## Review record
+
+| Version | Actual reviewer | Outcome | Changes / evidence |
+|---|---|---|---|
+| v0.1 | TBD | Not reviewed | TBD |
+
+## Required final output
+
+**Accountable:** PO · **Contributors:** BE, SEC, UX · **Review:** BL.
+
+Requirements catalog with stable IDs, User/System/Domain/Functional/Non-functional categories, rationale, acceptance criteria, scope and exclusions.
+
+Acceptance: evidence-backed claims, clear unresolved items, consistency with affected pages, and independent review record.
