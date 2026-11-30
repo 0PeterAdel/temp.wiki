@@ -1,41 +1,31 @@
 # Architecture Decision Log
 
-> **Page ID:** `DECISIONS` · **Type:** Working page · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
-| Responsibility | Role |
-|---|---|
-| Owner | TL — Technical Lead / Software Architect |
-| Contributors | AI, BE, DO |
-| Reviewer | SEC — Cybersecurity & Backend Engineer (Security Owner) |
-| Actual assignment / review | TBD in Jira; confirm different people |
-
-## How to complete this page
-
-Write in English. Replace prompts with actual findings; keep unresolved questions visible. Use short paragraphs, tables and diagrams only when they improve understanding. Label evidence, assumptions and proposals separately.
+**Owner:** Sasa · **Reviewer:** Tawfik
 
 ## Decision register
 
-**Required work:** Record open, proposed, agreed, rejected or superseded decisions; one row per material decision.
+**Do this:** Record open, proposed, agreed, rejected or superseded decisions; one row per material decision.
 
-**Expected output / writing format:** ID / question / status / authority / affected components / canonical decision.
+**Submit:** ID / question / status / authority / affected components / canonical decision.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Decision detail
 
-**Required work:** Use a decision note for significant trade-offs; link evidence, alternatives, scoped approval and revisit triggers.
+**Do this:** Use a decision note for significant trade-offs; link evidence, alternatives, scoped approval and revisit triggers.
 
-**Expected output / writing format:** Decision / alternatives / rationale / consequences / approval / review.
+**Submit:** Decision / alternatives / rationale / consequences / approval / review.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Propagation
 
-**Required work:** Update affected design pages and link any approved ADR in the real repository.
+**Do this:** Update affected design pages and link any approved ADR in the real repository.
 
-**Expected output / writing format:** Decision / affected IDs / update required / ADR link.
+**Submit:** Decision / affected IDs / update required / ADR link.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Review checklist
 
@@ -46,7 +36,7 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Related pages
 
-[Research & Decisions](Home#03--research--decisions) · [Shift Core — Home](Home)
+[Research & Decisions](Home) · [Shift Core — Home](Home)
 
 ## Starter decision (example, OPEN)
 

@@ -1,13 +1,7 @@
 # End-to-End Scenarios
 
-> **Page ID:** `SCENARIOS` · **Type:** System design workspace · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
-| Responsibility | Role |
-|---|---|
-| Owner | AI — AI Engineer & Research Lead |
-| Contributors | BE, FE, UX |
-| Reviewer | TL — Technical Lead / Software Architect |
-| Actual assignment / review | TBD in Jira; confirm different people |
+**Owner:** Peter · **Reviewer:** Sasa
 
 ## Objective
 Walk realistic tasks through the whole system to expose incompatible handoffs, assumptions and responsibilities before implementation.

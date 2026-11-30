@@ -1,47 +1,37 @@
 # Results & Evidence
 
-> **Page ID:** `RESULTS` · **Type:** Working page · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
-| Responsibility | Role |
-|---|---|
-| Owner | BE — Backend Engineer (Data & Persistence Owner) |
-| Contributors | AI, BL, DO |
-| Reviewer | SEC — Cybersecurity & Backend Engineer (Security Owner) |
-| Actual assignment / review | TBD in Jira; confirm different people |
-
-## How to complete this page
-
-Write in English. Replace prompts with actual findings; keep unresolved questions visible. Use short paragraphs, tables and diagrams only when they improve understanding. Label evidence, assumptions and proposals separately.
+**Owner:** Abu El Ola · **Reviewer:** Tawfik
 
 ## Evidence register
 
 **Responsible role:** BE · **Reviewer:** SEC. Confirm actual assignment in Jira.
 
-**Required work:** Link versioned test runs, benchmark artifacts and actual outputs from the real repository.
+**Do this:** Link versioned test runs, benchmark artifacts and actual outputs from the real repository.
 
-**Expected output / writing format:** Evidence ID / protocol / version / result / artifact link.
+**Submit:** Evidence ID / protocol / version / result / artifact link.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Interpretation
 
 **Responsible role:** AI · **Reviewer:** SEC. Confirm actual assignment in Jira.
 
-**Required work:** Separate observed facts, interpretations and unsupported claims.
+**Do this:** Separate observed facts, interpretations and unsupported claims.
 
-**Expected output / writing format:** Finding / supporting evidence / limitation / design impact.
+**Submit:** Finding / supporting evidence / limitation / design impact.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Negative & inconclusive results
 
 **Responsible role:** BL · **Reviewer:** SEC. Confirm actual assignment in Jira.
 
-**Required work:** Preserve failed or inconclusive checks and follow-up questions.
+**Do this:** Preserve failed or inconclusive checks and follow-up questions.
 
-**Expected output / writing format:** Failure / evidence / impact / next investigation.
+**Submit:** Failure / evidence / impact / next investigation.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Review checklist
 
@@ -52,7 +42,7 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Related pages
 
-[Testing & Evaluation](Home#05--testing--evaluation) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
+[Testing & Evaluation](Home) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
 
 ## Review record
 

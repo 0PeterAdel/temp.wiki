@@ -1,57 +1,47 @@
 # Requirements & Scope
 
-> **Page ID:** `SCOPE` · **Type:** Working page · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
-| Responsibility | Role |
-|---|---|
-| Owner | PO — Product Owner |
-| Contributors | BE, SEC, UX |
-| Reviewer | BL — Backend Lead |
-| Actual assignment / review | TBD in Jira; confirm different people |
-
-## How to complete this page
-
-Write in English. Replace prompts with actual findings; keep unresolved questions visible. Use short paragraphs, tables and diagrams only when they improve understanding. Label evidence, assumptions and proposals separately.
+**Owner:** Peter · **Reviewer:** Sasa
 
 ## Functional requirements
 
 **Responsible role:** PO · **Reviewer:** BL. Confirm actual assignment in Jira.
 
-**Required work:** Give each requirement a stable ID and state the user outcome, not a framework choice.
+**Do this:** Give each requirement a stable ID and state the user outcome, not a framework choice.
 
-**Expected output / writing format:** Requirement ID / description / rationale / acceptance concept.
+**Submit:** Requirement ID / description / rationale / acceptance concept.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Quality requirements
 
 **Responsible role:** BE · **Reviewer:** BL. Confirm actual assignment in Jira.
 
-**Required work:** Discuss reliability, security, usability, traceability and operating constraints; avoid unsupported targets.
+**Do this:** Discuss reliability, security, usability, traceability and operating constraints; avoid unsupported targets.
 
-**Expected output / writing format:** Quality attribute / target or TBD / verification approach.
+**Submit:** Quality attribute / target or TBD / verification approach.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## MVP & exclusions
 
 **Responsible role:** SEC · **Reviewer:** BL. Confirm actual assignment in Jira.
 
-**Required work:** Identify proposed minimum demonstrable scope and what is deferred; obtain PO agreement.
+**Do this:** Identify proposed minimum demonstrable scope and what is deferred; obtain PO agreement.
 
-**Expected output / writing format:** Capability / in or out / rationale / status.
+**Submit:** Capability / in or out / rationale / status.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Assumptions & dependencies
 
 **Responsible role:** UX · **Reviewer:** BL. Confirm actual assignment in Jira.
 
-**Required work:** Surface domain assumptions, data availability and external runtime constraints.
+**Do this:** Surface domain assumptions, data availability and external runtime constraints.
 
-**Expected output / writing format:** Assumption / risk / owner / question link.
+**Submit:** Assumption / risk / owner / question link.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Review checklist
 
@@ -62,7 +52,7 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Related pages
 
-[Project](Home#01--project) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
+[Project](Home) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
 
 ## Review record
 

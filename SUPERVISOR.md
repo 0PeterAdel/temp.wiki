@@ -1,47 +1,37 @@
 # Supervisor Feedback
 
-> **Page ID:** `SUPERVISOR` · **Type:** Working page · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
-| Responsibility | Role |
-|---|---|
-| Owner | PO — Product Owner |
-| Contributors | UX, SM |
-| Reviewer | TL — Technical Lead / Software Architect |
-| Actual assignment / review | TBD in Jira; confirm different people |
-
-## How to complete this page
-
-Write in English. Replace prompts with actual findings; keep unresolved questions visible. Use short paragraphs, tables and diagrams only when they improve understanding. Label evidence, assumptions and proposals separately.
+**Owner:** Peter · **Reviewer:** Sasa
 
 ## Original feedback
 
 **Responsible role:** PO · **Reviewer:** TL. Confirm actual assignment in Jira.
 
-**Required work:** Record exact wording only when available; otherwise explicitly mark a paraphrase.
+**Do this:** Record exact wording only when available; otherwise explicitly mark a paraphrase.
 
-**Expected output / writing format:** Date / source / quote or paraphrase / context.
+**Submit:** Date / source / quote or paraphrase / context.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Interpretation & implications
 
 **Responsible role:** UX · **Reviewer:** TL. Confirm actual assignment in Jira.
 
-**Required work:** Distinguish team interpretation from supervisor statements.
+**Do this:** Distinguish team interpretation from supervisor statements.
 
-**Expected output / writing format:** Feedback ID / interpretation / affected components / questions.
+**Submit:** Feedback ID / interpretation / affected components / questions.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Response & evidence
 
 **Responsible role:** SM · **Reviewer:** TL. Confirm actual assignment in Jira.
 
-**Required work:** Describe proposed or agreed response and planned or actual proof separately.
+**Do this:** Describe proposed or agreed response and planned or actual proof separately.
 
-**Expected output / writing format:** Feedback / response / evidence required / evidence link / status.
+**Submit:** Feedback / response / evidence required / evidence link / status.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Review checklist
 
@@ -52,7 +42,7 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Related pages
 
-[Team & Project Records](Home#06--team--governance) · [Shift Core — Home](Home)
+[Team & Project Records](Home) · [Shift Core — Home](Home)
 
 ## Review record
 

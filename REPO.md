@@ -1,57 +1,47 @@
 # Repository & Engineering Guide
 
-> **Page ID:** `REPO` · **Type:** Working page · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
-| Responsibility | Role |
-|---|---|
-| Owner | BL — Backend Lead |
-| Contributors | DO, FE, SEC |
-| Reviewer | AI — AI Engineer & Research Lead |
-| Actual assignment / review | TBD in Jira; confirm different people |
-
-## How to complete this page
-
-Write in English. Replace prompts with actual findings; keep unresolved questions visible. Use short paragraphs, tables and diagrams only when they improve understanding. Label evidence, assumptions and proposals separately.
+**Owner:** Sasa · **Reviewer:** Peter
 
 ## Repository layout
 
 **Responsible role:** BL · **Reviewer:** AI. Confirm actual assignment in Jira.
 
-**Required work:** Describe apps, services, shared contracts, domain packs, database, infrastructure, tests, docs and academic artifacts as a proposed layout until approved.
+**Do this:** Describe apps, services, shared contracts, domain packs, database, infrastructure, tests, docs and academic artifacts as a proposed layout until approved.
 
-**Expected output / writing format:** Path / purpose / ownership / source.
+**Submit:** Path / purpose / ownership / source.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Git & quality workflow
 
 **Responsible role:** DO · **Reviewer:** AI. Confirm actual assignment in Jira.
 
-**Required work:** Specify main-based short-lived branches, review and CI as the earlier proposed direction; confirm before adopting.
+**Do this:** Specify main-based short-lived branches, review and CI as the earlier proposed direction; confirm before adopting.
 
-**Expected output / writing format:** Rule / rationale / enforcement / exceptions.
+**Submit:** Rule / rationale / enforcement / exceptions.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Documentation boundary
 
 **Responsible role:** FE · **Reviewer:** AI. Confirm actual assignment in Jira.
 
-**Required work:** Map canonical engineering specifications, ADRs, experiments and academic source files to their real repository locations.
+**Do this:** Map canonical engineering specifications, ADRs, experiments and academic source files to their real repository locations.
 
-**Expected output / writing format:** Artifact / canonical source / Wiki link policy.
+**Submit:** Artifact / canonical source / Wiki link policy.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Local development
 
 **Responsible role:** SEC · **Reviewer:** AI. Confirm actual assignment in Jira.
 
-**Required work:** Link actual setup commands only when verified.
+**Do this:** Link actual setup commands only when verified.
 
-**Expected output / writing format:** Prerequisite / command / expected result / reference.
+**Submit:** Prerequisite / command / expected result / reference.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Review checklist
 
@@ -62,7 +52,7 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Related pages
 
-[Development](Home#04--development) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
+[Development](Home) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
 
 ## Review record
 

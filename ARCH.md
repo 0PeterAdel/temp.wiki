@@ -1,67 +1,57 @@
 # System Architecture
 
-> **Page ID:** `ARCH` · **Type:** Working page · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
-| Responsibility | Role |
-|---|---|
-| Owner | TL — Technical Lead / Software Architect |
-| Contributors | AI, DO, SEC |
-| Reviewer | BE — Backend Engineer (Data & Persistence Owner) |
-| Actual assignment / review | TBD in Jira; confirm different people |
-
-## How to complete this page
-
-Write in English. Replace prompts with actual findings; keep unresolved questions visible. Use short paragraphs, tables and diagrams only when they improve understanding. Label evidence, assumptions and proposals separately.
+**Owner:** Sasa · **Reviewer:** Abu El Ola
 
 ## System context
 
 **Responsible role:** TL · **Reviewer:** BE. Confirm actual assignment in Jira.
 
-**Required work:** Draw users, Shift Core and external systems; identify trust and responsibility boundaries.
+**Do this:** Draw users, Shift Core and external systems; identify trust and responsibility boundaries.
 
-**Expected output / writing format:** Context diagram + actor/responsibility table.
+**Submit:** Context diagram + actor/responsibility table.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Component map
 
 **Responsible role:** AI · **Reviewer:** BE. Confirm actual assignment in Jira.
 
-**Required work:** Describe runtime layers, shared services and cross-system concerns; show stable IDs and current order without claiming approval.
+**Do this:** Describe runtime layers, shared services and cross-system concerns; show stable IDs and current order without claiming approval.
 
-**Expected output / writing format:** Component ID / name / role / inputs / outputs / status.
+**Submit:** Component ID / name / role / inputs / outputs / status.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Interactions
 
 **Responsible role:** DO · **Reviewer:** BE. Confirm actual assignment in Jira.
 
-**Required work:** Draw control and information flows including non-linear callbacks; explain shared services do not automatically become stages.
+**Do this:** Draw control and information flows including non-linear callbacks; explain shared services do not automatically become stages.
 
-**Expected output / writing format:** Diagram + interaction / trigger / exchanged information.
+**Submit:** Diagram + interaction / trigger / exchanged information.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Design principles
 
 **Responsible role:** SEC · **Reviewer:** BE. Confirm actual assignment in Jira.
 
-**Required work:** Identify separation of concerns, authority, evidence and experience principles; mark open or agreed.
+**Do this:** Identify separation of concerns, authority, evidence and experience principles; mark open or agreed.
 
-**Expected output / writing format:** Principle / rationale / source decision.
+**Submit:** Principle / rationale / source decision.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Change impact
 
 **Responsible role:** SEC · **Reviewer:** BE. Confirm actual assignment in Jira.
 
-**Required work:** For each proposed split, merge or move, record affected components and links.
+**Do this:** For each proposed split, merge or move, record affected components and links.
 
-**Expected output / writing format:** Change / dependencies / questions / reviewer.
+**Submit:** Change / dependencies / questions / reviewer.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Review checklist
 
@@ -72,7 +62,7 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Related pages
 
-[System Design](Home#02--system-design) · [Shift Core — Home](Home)
+[System Design](Home) · [Shift Core — Home](Home)
 
 ## Candidate lifecycle map (editable, not approved)
 
@@ -90,7 +80,7 @@ flowchart LR
 
 The diagram is a starting illustration based on the supplied nine-component list; transitions and authority require review. Recovery is conditional, not an inevitable step. Update this map when components move, merge or split.
 
-[Runtime Layers](Home#runtime-layers) · [Shared Components](Home#shared-components) · [Cross-System Design](Home#cross-system-design)
+[Runtime Layers](Home) · [Shared Components](Home) · [Cross-System Design](Home)
 
 ## Review record
 

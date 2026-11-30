@@ -1,57 +1,47 @@
 # System Workflow
 
-> **Page ID:** `WORKFLOW` · **Type:** Working page · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
-| Responsibility | Role |
-|---|---|
-| Owner | BL — Backend Lead |
-| Contributors | AI, BE |
-| Reviewer | FE — Frontend Engineer (Frontend Owner) |
-| Actual assignment / review | TBD in Jira; confirm different people |
-
-## How to complete this page
-
-Write in English. Replace prompts with actual findings; keep unresolved questions visible. Use short paragraphs, tables and diagrams only when they improve understanding. Label evidence, assumptions and proposals separately.
+**Owner:** Sasa · **Reviewer:** Augesta
 
 ## Normal flow
 
 **Responsible role:** BL · **Reviewer:** FE. Confirm actual assignment in Jira.
 
-**Required work:** Walk through one use case from creation to completion and experience; reference components by stable ID.
+**Do this:** Walk through one use case from creation to completion and experience; reference components by stable ID.
 
-**Expected output / writing format:** Step / component / input / output / transition.
+**Submit:** Step / component / input / output / transition.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Non-linear flow
 
 **Responsible role:** AI · **Reviewer:** FE. Confirm actual assignment in Jira.
 
-**Required work:** Explain clarification, denied permissions, failure, replanning and recovery branches.
+**Do this:** Explain clarification, denied permissions, failure, replanning and recovery branches.
 
-**Expected output / writing format:** Trigger / branch / decision authority / re-entry or stop.
+**Submit:** Trigger / branch / decision authority / re-entry or stop.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## State & authority
 
 **Responsible role:** BE · **Reviewer:** FE. Confirm actual assignment in Jira.
 
-**Required work:** Identify which component owns each important lifecycle decision and distinguish attempt success from completion.
+**Do this:** Identify which component owns each important lifecycle decision and distinguish attempt success from completion.
 
-**Expected output / writing format:** State / allowed transition / responsible component / evidence.
+**Submit:** State / allowed transition / responsible component / evidence.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Cross-layer contracts
 
 **Responsible role:** BE · **Reviewer:** FE. Confirm actual assignment in Jira.
 
-**Required work:** List information exchanged at boundaries without inventing final schemas.
+**Do this:** List information exchanged at boundaries without inventing final schemas.
 
-**Expected output / writing format:** Producer / consumer / conceptual artifact / validation question.
+**Submit:** Producer / consumer / conceptual artifact / validation question.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Review checklist
 
@@ -62,7 +52,7 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Related pages
 
-[System Design](Home#02--system-design) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
+[System Design](Home) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
 
 ## Review record
 

@@ -1,13 +1,9 @@
 # Graduation Project Book
 
-> **Page ID:** `ACADEMIC` · **Type:** Official academic outline · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
-| Responsibility | Role |
-|---|---|
-| Owner | PO — Product Owner |
-| Contributors | UX, SM, BE |
-| Reviewer | TL — Technical Lead / Software Architect |
-| Actual assignment / review | TBD in Jira; confirm different people |
+**Owner:** Peter · **Reviewer:** Sasa
+
+**December defense scope: Chapters 1–4 only.** Draft from reviewed wiki material with AI assistance, verify sources and diagrams. Internal package target 20 Dec; official defense 22–23 Dec. Confirm the earlier printed-copy deadline in the institute template with the supervisor immediately; if it applies, advance the book milestone. Chapters 5–6 below are retained for later work.
 
 ## Purpose and writing rules
 
@@ -47,7 +43,7 @@ Write the book in English except for the required Arabic summary. Use clear acad
 ### Chapter 1: Introduction
 
 **Chapter owner:** Product Owner · **Reviewer:** Technical Lead / Software Architect · **Contributors:** AI & Research Lead, UI/UX Designer, all relevant roles.  
-**Sources:** [Project](Home#01--project), [Overview](OVERVIEW), [Problem & Vision](VISION), [Scope](SCOPE), [Use Cases](USECASES).
+**Sources:** [Project](Home), [Overview](OVERVIEW), [Problem & Vision](VISION), [Scope](SCOPE), [Use Cases](USECASES).
 
 | Section | What to write / expected output | Proposed section owner | Wiki source | Reviewer |
 |---|---|---|---|---|
@@ -62,7 +58,7 @@ Write the book in English except for the required Arabic summary. Use clear acad
 ### Chapter 2: Background and Previous Work
 
 **Chapter owner:** AI Engineer & Research Lead · **Reviewer:** Technical Lead / Software Architect · **Contributors:** any team member, including Backend, Frontend and Security.  
-**Sources:** [Research Library](LIBRARY), [Research & Decisions](Home#03--research--decisions), [Architecture](ARCH).
+**Sources:** [Research Library](LIBRARY), [Research & Decisions](Home), [Architecture](ARCH).
 
 | Section | What to write / expected output | Proposed section owner | Wiki source | Reviewer |
 |---|---|---|---|---|
@@ -72,7 +68,7 @@ Write the book in English except for the required Arabic summary. Use clear acad
 ### Chapter 3: Planning and Analysis
 
 **Chapter owner:** Product Owner · **Reviewer:** Technical Lead / Software Architect · **Contributors:** Scrum Master, Backend Lead, AI & Research Lead, UI/UX, DevOps, Security.  
-**Sources:** [Scope](SCOPE), [Use Cases](USECASES), [Roadmap](ROADMAP), [Jira](ROADMAP#jira-work-items), [Research Library](LIBRARY).
+**Sources:** [Scope](SCOPE), [Use Cases](USECASES), [Roadmap](ROADMAP), [Jira](ROADMAP), [Research Library](LIBRARY).
 
 | Section | What to write / expected output | Proposed section owner | Wiki source | Reviewer |
 |---|---|---|---|---|
@@ -93,7 +89,7 @@ Write the book in English except for the required Arabic summary. Use clear acad
 ### Chapter 4: Design
 
 **Chapter owner:** Technical Lead / Software Architect · **Reviewer:** independent Backend Engineer plus Security/AI specialists for relevant sections · **Contributors:** all engineering and design roles.  
-**Sources:** [System Design](Home#02--system-design), [Architecture](ARCH), [Workflow](WORKFLOW), [Data & Storage](DATA), [Security & Trust](TRUST), [User Experience](UXD), [Decisions](DECISIONS).
+**Sources:** [System Design](Home), [Architecture](ARCH), [Workflow](WORKFLOW), [Data & Storage](DATA), [Security & Trust](TRUST), [User Experience](UXD), [Decisions](DECISIONS).
 
 | Section | What to write / expected output | Proposed section owner | Wiki source | Reviewer |
 |---|---|---|---|---|
@@ -174,7 +170,7 @@ Link research evidence, diagrams, known limitations and claims used in the prese
 
 ## Related pages
 
-[Team & Project Records](Home#06--team--governance) · [Supervisor Feedback](SUPERVISOR) · [Ownership Matrix](OWNERSHIP) · [Shift Core — Home](Home)
+[Team & Project Records](Home) · [Supervisor Feedback](SUPERVISOR) · [Ownership Matrix](OWNERSHIP) · [Shift Core — Home](Home)
 
 
 **Month-one scope:** complete the outline, responsibilities, source mapping and institutional requirements only; writing the full book is outside this Wiki deadline.

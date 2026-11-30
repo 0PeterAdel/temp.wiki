@@ -1,47 +1,37 @@
 # Meeting Notes
 
-> **Page ID:** `MEETINGS` · **Type:** Working page · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
-| Responsibility | Role |
-|---|---|
-| Owner | SM — Scrum Master |
-| Contributors | BE, FE |
-| Reviewer | PO — Product Owner |
-| Actual assignment / review | TBD in Jira; confirm different people |
-
-## How to complete this page
-
-Write in English. Replace prompts with actual findings; keep unresolved questions visible. Use short paragraphs, tables and diagrams only when they improve understanding. Label evidence, assumptions and proposals separately.
+**Owner:** Tawfik · **Reviewer:** Peter
 
 ## Meeting record
 
 **Responsible role:** SM · **Reviewer:** PO. Confirm actual assignment in Jira.
 
-**Required work:** Write date, participants by role, purpose and main insights.
+**Do this:** Write date, participants by role, purpose and main insights.
 
-**Expected output / writing format:** Date / agenda / insights / unresolved issues.
+**Submit:** Date / agenda / insights / unresolved issues.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Decisions & questions
 
 **Responsible role:** BE · **Reviewer:** PO. Confirm actual assignment in Jira.
 
-**Required work:** Link canonical question or decision records; do not claim agreement without confirmation.
+**Do this:** Link canonical question or decision records; do not claim agreement without confirmation.
 
-**Expected output / writing format:** Topic / outcome / record link.
+**Submit:** Topic / outcome / record link.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Follow-up
 
 **Responsible role:** FE · **Reviewer:** PO. Confirm actual assignment in Jira.
 
-**Required work:** Record action owners by role and link Jira if created.
+**Do this:** Record action owners by role and link Jira if created.
 
-**Expected output / writing format:** Action / role / due if agreed / reference.
+**Submit:** Action / role / due if agreed / reference.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Review checklist
 
@@ -52,7 +42,7 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Related pages
 
-[Team & Project Records](Home#06--team--governance) · [Shift Core — Home](Home)
+[Team & Project Records](Home) · [Shift Core — Home](Home)
 
 ## Review record
 

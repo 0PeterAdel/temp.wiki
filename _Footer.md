@@ -1,1 +1,1 @@
-Shift Core · Master Wiki v2.0 · [Home](Home) · [Ways of Working](WAYS) · [Design Blockers](QUESTIONS)
+[Home](Home) · [Jira](https://shiftcore-cai.atlassian.net/jira/software/c/projects/CAIR/boards/2/backlog) · [December plan](ROADMAP) · [Working rules](WAYS)

@@ -1,102 +1,33 @@
-# Shift Core — Master Wiki v2.0
+# Shift Core — Start here
 
-> **Page ID:** `Home` · **Type:** Navigation and baseline · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
+**One team. Clear tasks. Real deliverables.**
 
-| Responsibility | Role |
+[Open Jira Backlog](https://shiftcore-cai.atlassian.net/jira/software/c/projects/CAIR/boards/2/backlog) · [December plan](ROADMAP) · [Working rules](WAYS)
+
+1. Open your Jira task and read its output and deadline.
+2. Open the linked design section; follow the short steps.
+3. Submit the actual diagram, model, research answer or design. Add the link to Jira and request review.
+
+## Your workspace
+
+| Member | Area |
 |---|---|
-| Owner | PO — Product Owner |
-| Contributors | SM, TL |
-| Reviewer | FE — Frontend Engineer (Frontend Owner) |
-| Actual assignment / review | TBD in Jira; confirm different people |
+| [Peter](TEAM-Peter) | AI & Product |
+| [Sasa](TEAM-Sasa) | Architecture & Backend |
+| [Tawfik](TEAM-Tawfik) | Security & Scrum |
+| [Abu El Ola](TEAM-Abu-El-Ola) | Data & Integration |
+| [Sameh](TEAM-Sameh) | Infrastructure |
+| [Augesta](TEAM-Augesta) | Frontend & Diagrams |
+| [Salsabil](TEAM-Salsabil) | UI/UX |
 
-A 30-day design-driven workspace for a seven-person team. Candidate designs, not completed research or approved implementation. Wiki = knowledge and design; Jira = live assignments, timeline and delivery; real repository = approved specifications and code. Academic = official outline, not full manuscript this month.
+## Project knowledge
 
-## Start here
-1. Confirm role assignments and capacity in [Roles & Ownership](OWNERSHIP).
-2. Establish requirements and candidate architecture; choose priority design slices.
-3. Work on elements, classify blockers, research alternatives and review decisions.
-4. Integrate via end-to-end scenarios and diagrams.
-5. Review the agreed scope against the definition of done.
+- [Project overview](OVERVIEW) · [Requirements](SCOPE) · [Vision](VISION)
+- [System architecture](ARCH) · [Lifecycle](WORKFLOW) · [Scenarios](SCENARIOS) · [Diagrams](MODELS)
+- [Design components](OWNERSHIP#design-elements) · [Research](LIBRARY) · [Questions](QUESTIONS) · [Decisions](DECISIONS)
+- [UI/UX](UXD) · [Book Chapters 1–4](ACADEMIC) · [Supervisor feedback](SUPERVISOR)
 
-## 01 — Project
+## Delivery targets
+2 Dec: working wiki and planned backlog. 6 Dec: foundation. 13 Dec: integrated draft. 16 Dec: core design freeze. 20 Dec: book, presentation and UI/UX. 21 Dec: rehearsal. 22–23 Dec: official defense. 31 Dec: final engineering baseline.
 
-- [Project Overview](OVERVIEW)
-- [Problem & Vision](VISION)
-- [Requirements & Scope](SCOPE)
-- [Use Cases & Scenarios](USECASES)
-
-## 02 — System Design
-
-- [System Architecture](ARCH)
-- [System Workflow](WORKFLOW)
-- [End-to-End Scenarios](SCENARIOS)
-- [System Models & Diagrams](MODELS)
-
-### Runtime Layers
-
-- [Task Creation](TASK)
-- [Task Analysis](ANALYSIS)
-- [Task Planning](PLAN)
-- [Task Preparation](PREP)
-- [Task Execution](EXEC)
-- [Verification & Evaluation](VERIFY)
-- [Repair & Recovery](RECOVERY)
-- [Completion Gate](GATE)
-- [Experience Management](EXP)
-
-### Shared Components
-
-- [Ask & Decide](ASK)
-- [Policy, Knowledge & Memory](PKM)
-
-### Cross-System Design
-
-- [Data & Storage](DATA)
-- [Security & Trust](TRUST)
-- [User Experience](UXD)
-- [Infrastructure & Deployment](INFRA)
-
-## 03 — Research & Decisions
-
-- [Open Questions & Design Blockers](QUESTIONS)
-- [Research Library](LIBRARY)
-- [Architecture Decision Log](DECISIONS)
-
-## 04 — Development
-
-- [Technical Architecture](TECHARCH)
-- [Technology Stack](STACK)
-- [Repository & Engineering Guide](REPO)
-- [Roadmap & Jira](ROADMAP)
-
-## 05 — Testing & Evaluation
-
-- [Testing Strategy](TESTSTRAT)
-- [Research Evaluation](RESEVAL)
-- [Results & Evidence](RESULTS)
-
-## 06 — Team & Governance
-
-- [Roles & Ownership](OWNERSHIP)
-- [Ways of Working & Templates](WAYS)
-- [Meeting Notes](MEETINGS)
-- [Supervisor Feedback](SUPERVISOR)
-
-## 07 — Academic
-
-- [Graduation Project Book](ACADEMIC)
-
-## Definition of done — 30 days
-- [ ] Each of 57 design elements has an owner, explicit work, expected output and independent reviewer.
-- [ ] Priority requirements trace to design and evaluation; inputs, outputs, boundaries and authority agree.
-- [ ] End-to-end success, failure, ambiguity and stop scenarios are coherent; diagrams agree.
-- [ ] Material decisions cite evidence and alternatives; blockers resolved or explicitly outside agreed scope.
-- [ ] Academic outline mapped, links work, Jira is live work tracker, baseline independently reviewed.
-
-**Current milestone:** [Roadmap & Jira](ROADMAP). Actual Jira project and dates not yet linked.
-
-## Review record
-
-| Version | Actual reviewer | Outcome | Changes / evidence |
-|---|---|---|---|
-| v0.1 | TBD | Not reviewed | TBD |
+Internal dates are proposed pending team estimates. Current design is a scaffold, not approved implementation. Original detailed v2.0 is preserved at wiki commit 73f66eb29dc6bed2ba36dd120f7c6045767d0eec.

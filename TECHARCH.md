@@ -1,47 +1,37 @@
 # Technical Architecture
 
-> **Page ID:** `TECHARCH` · **Type:** Working page · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
-| Responsibility | Role |
-|---|---|
-| Owner | TL — Technical Lead / Software Architect |
-| Contributors | AI, BE, DO |
-| Reviewer | SEC — Cybersecurity & Backend Engineer (Security Owner) |
-| Actual assignment / review | TBD in Jira; confirm different people |
-
-## How to complete this page
-
-Write in English. Replace prompts with actual findings; keep unresolved questions visible. Use short paragraphs, tables and diagrams only when they improve understanding. Label evidence, assumptions and proposals separately.
+**Owner:** Sasa · **Reviewer:** Tawfik
 
 ## Component mapping
 
 **Responsible role:** TL · **Reviewer:** SEC. Confirm actual assignment in Jira.
 
-**Required work:** Map agreed conceptual components to proposed implementation modules; a layer does not automatically mean a service.
+**Do this:** Map agreed conceptual components to proposed implementation modules; a layer does not automatically mean a service.
 
-**Expected output / writing format:** Component ID / module / boundary / design reference.
+**Submit:** Component ID / module / boundary / design reference.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Technical contracts
 
 **Responsible role:** AI · **Reviewer:** SEC. Confirm actual assignment in Jira.
 
-**Required work:** Define interface requirements, errors, versioning and authority; link canonical specs in the real repository.
+**Do this:** Define interface requirements, errors, versioning and authority; link canonical specs in the real repository.
 
-**Expected output / writing format:** Producer / consumer / contract / error semantics / link.
+**Submit:** Producer / consumer / contract / error semantics / link.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Integration design
 
 **Responsible role:** BE · **Reviewer:** SEC. Confirm actual assignment in Jira.
 
-**Required work:** Outline interaction topology, persistence boundaries and integration risks.
+**Do this:** Outline interaction topology, persistence boundaries and integration risks.
 
-**Expected output / writing format:** Diagram + dependency / failure / verification approach.
+**Submit:** Diagram + dependency / failure / verification approach.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Review checklist
 
@@ -52,7 +42,7 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Related pages
 
-[Development](Home#04--development) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
+[Development](Home) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
 
 ## Review record
 

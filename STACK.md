@@ -1,47 +1,37 @@
 # Technology Stack
 
-> **Page ID:** `STACK` · **Type:** Working page · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
-| Responsibility | Role |
-|---|---|
-| Owner | TL — Technical Lead / Software Architect |
-| Contributors | AI, BE, DO |
-| Reviewer | SEC — Cybersecurity & Backend Engineer (Security Owner) |
-| Actual assignment / review | TBD in Jira; confirm different people |
-
-## How to complete this page
-
-Write in English. Replace prompts with actual findings; keep unresolved questions visible. Use short paragraphs, tables and diagrams only when they improve understanding. Label evidence, assumptions and proposals separately.
+**Owner:** Sasa · **Reviewer:** Tawfik
 
 ## Constraints
 
 **Responsible role:** TL · **Reviewer:** SEC. Confirm actual assignment in Jira.
 
-**Required work:** Record team skill, hosting, budget, portability and security requirements.
+**Do this:** Record team skill, hosting, budget, portability and security requirements.
 
-**Expected output / writing format:** Constraint / source / impact.
+**Submit:** Constraint / source / impact.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Candidates
 
 **Responsible role:** AI · **Reviewer:** SEC. Confirm actual assignment in Jira.
 
-**Required work:** Compare frameworks, data stores and runtime providers against the same criteria; avoid selecting from fashion.
+**Do this:** Compare frameworks, data stores and runtime providers against the same criteria; avoid selecting from fashion.
 
-**Expected output / writing format:** Area / options / criteria / evidence / limitations.
+**Submit:** Area / options / criteria / evidence / limitations.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Selection
 
 **Responsible role:** BE · **Reviewer:** SEC. Confirm actual assignment in Jira.
 
-**Required work:** Record scoped recommendation and decision status; link approved ADRs.
+**Do this:** Record scoped recommendation and decision status; link approved ADRs.
 
-**Expected output / writing format:** Technology / version range / decision ID / rationale / status.
+**Submit:** Technology / version range / decision ID / rationale / status.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Review checklist
 
@@ -52,7 +42,7 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Related pages
 
-[Development](Home#04--development) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
+[Development](Home) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
 
 ## Review record
 

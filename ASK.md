@@ -1,376 +1,106 @@
 # Ask & Decide
 
-> **Page ID:** `ASK` · **Type:** Component design workspace · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
+**Component owner:** Salsabil · **Reviewer:** Sasa
 
-| Responsibility | Role |
-|---|---|
-| Owner | UX — UI/UX Designer & Mobile (Design Owner) |
-| Contributors | AI, SEC, FE |
-| Reviewer | TL — Technical Lead / Software Architect |
-| Actual assignment / review | TBD in Jira; confirm different people |
+[Home](Home) · [Jira tasks](https://shiftcore-cai.atlassian.net/jira/software/c/projects/CAIR/boards/2/backlog)
 
-## Overview & current understanding
+## What we are designing
 
-**Candidate vision:** Explore a shared capability for clarification, approval and decision context when uncertainty or authority requires it.
+Explore a shared capability for clarification, approval and decision context when uncertainty or authority requires it.
 
-**Candidate boundary:** Callable across components; not a mandatory lifecycle stage or a replacement for technical decision authority.
+**Boundary (proposed):** Callable across components; not a mandatory lifecycle stage or a replacement for technical decision authority.
 
-**Design work:** Explain why this component exists, what goes wrong without it, and the authority it should or should not possess. Verify these candidate statements; do not treat them as approved contracts.
+**Example:** A material ambiguity blocks planning, while a harmless default can proceed with an explicit assumption.
 
-## Workflow & conceptual interfaces
+## What to deliver
 
-Describe the normal input → behavior → output flow; include ambiguous, denied, failed or incomplete paths when relevant.
+| Work | Owner | Output |
+|---|---|---|
+| [Clarification](ASK#ask-clarify) | Salsabil | Uncertainty / question / response / resulting context |
+| [Approval & Authorization](ASK#ask-approval) | Tawfik | Request / authority / scope / decision / validity |
+| [Decision Context](ASK#ask-decision) | Peter | Decision request / options / evidence / outcome / affected component |
 
-| Input / trigger | Source | Conceptual behavior | Output / next component | Unknowns |
-|---|---|---|---|---|
-| TBD | TBD | TBD | TBD | TBD |
+**Component output:** one coherent input → action → output flow, with a normal and a failure case. Owner joins outputs; reviewer checks consistency. Record only important unresolved questions in [QUESTIONS](QUESTIONS) and actual decisions in [DECISIONS](DECISIONS).
 
-**Scenario to develop:** A material ambiguity blocks planning, while a harmless default can proceed with an explicit assumption.
+**Design summary:** _Not submitted yet._
 
-## Elements & ownership
+## ASK-CLARIFY
 
-The component owner integrates the design. Eight substantial elements retain independent pages; all other elements are canonical sections. Confirm actual assignees in Jira, and never let a co-author independently approve the same work.
+**Clarification**
 
-| Element | Owner | Contributors | Reviewer | Expected output fields |
-|---|---|---|---|---|
-| [Clarification](ASK#ask-clarify) | UX | FE | AI | Uncertainty / question / response / resulting context |
-| [Approval & Authorization](ASK#ask-approval) | SEC | UX, BE | TL | Request / authority / scope / decision / validity |
-| [Decision Context](ASK#ask-decision) | AI | BE, UX | TL | Decision request / options / evidence / outcome / affected component |
+**Owner:** Salsabil · **Reviewer:** Peter
 
-## Expected component outputs
+**Goal:** Design clarification that resolves material uncertainty without needless interruption.
 
-- Coherent purpose, responsibilities and exclusions.
-- Reviewed conceptual workflow and input/output model with normal and failure examples.
-- Element deliverables integrated into a consistent model; unresolved cross-element conflicts visible.
-- Material questions and their impact, linked research and decisions; no silent assumptions.
+**Do this:**
+1. Identify question triggers
+2. Compare default assumption and explicit clarification
+3. Sketch response and no-response flows
 
-## Open questions & decision blocks
-
-The following are starter prompts, not confirmed blockers. The owner must classify them after discussion. Detailed question records live in the element pages.
-
-| Question | Impact / affected element | Classification | Source |
-|---|---|---|---|
-| When is a question worth interrupting the user? | Clarification | To triage | [Question & work](ASK#ask-clarify) |
-| Can user approval override system policy? | Approval & Authorization | To triage | [Question & work](ASK#ask-approval) |
-| How do we preserve which decision a downstream action relied on? | Decision Context | To triage | [Question & work](ASK#ask-decision) |
-
-## Dependencies & shared responsibilities
-
-[Task Analysis](ANALYSIS) · [Task Planning](PLAN) · [Repair & Recovery](RECOVERY) · [Completion Gate](GATE) · [User Experience](UXD) · [Security & Trust](TRUST)
-
-For each material dependency, record exchanged information, authority, failure behavior and any unresolved assumptions.
-
-## Research & decisions
-
-Link investigation notes and material decisions; write their effect on this component here. No decisions have been marked Agreed by this scaffold.
-
-[Open Questions](QUESTIONS) · [Research Library](LIBRARY) · [Decision Log](DECISIONS)
-
-## Jira work & implementation handoff
-
-Track design and research now; implementation requires an agreed design slice. Use the [Work Package & Jira Template](WAYS#t-jira); Jira owns delivery status.
-
-| Work package | Design reference | Expected outcome | Dependencies | Jira link |
-|---|---|---|---|---|
-| TBD | TBD | TBD | TBD | Not created |
-
-## Review criteria
-
-- [ ] Element outputs reconcile with one another and the conceptual architecture.
-- [ ] Authority and boundaries are clear; scenarios include failures and uncertainty.
-- [ ] Blocking questions affecting the proposed agreed scope are resolved or scope is narrowed.
-- [ ] A distinct reviewer checks technical consistency; affected roles are consulted.
-
-## Design changes
-
-| Date / version | Change | Reason / decision link | Impact |
-|---|---|---|---|
-| Initial scaffold | Candidate elements and questions | Source discussion; not approved design | Review with team |
-
-## Responsibilities, boundaries & handoff review
-
-Record allowed authority, excluded responsibilities, input and output schemas at a conceptual level, source and destination, invalid/missing inputs, failure paths, and affected requirements. Draw a normal and alternative workflow; reconcile with [System Workflow](WORKFLOW) and [End-to-End Scenarios](SCENARIOS).
-
-## Element workspaces
-
-### ASK-CLARIFY
-
-**Clarification** · **Owner:** UX · **Contributors:** FE · **Reviewer:** AI · **Status:** Not Started
-
-#### Objective
-
-Design clarification that resolves material uncertainty without needless interruption.
-
-#### Required work & writing guidance
-
-##### 1. Identify question triggers
-
-**Responsible role:** UX · **Reviewer:** AI
-
-Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
-
-_Working content: TBD._
-
-##### 2. Compare default assumption and explicit clarification
-
-**Responsible role:** FE · **Reviewer:** AI
-
-Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
-
-_Working content: TBD._
-
-##### 3. Sketch response and no-response flows
-
-**Responsible role:** FE · **Reviewer:** AI
-
-Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
-
-_Working content: TBD._
-
-#### Current understanding & proposed design
-
-Write a concise conceptual model in your own words. Include purpose, inputs, outputs, responsibilities, boundaries and what happens when the expected input is missing or invalid. Compare alternatives when the choice matters.
-
-#### Example scenario
-
-**Starter case:** A minor naming preference is missing but a safety constraint is ambiguous.
-
-Describe input, expected behavior, result and what happens in a failure or ambiguous variant. This is a design exercise, not an implemented test result.
-
-#### Expected deliverables — output format
-
-Complete the following tailored table as part of this page. Add a diagram or short scenario when it makes the explanation clearer.
+**Submit:** complete this model with a concrete example; add a diagram when useful.
 
 | Uncertainty | question | response | resulting context |
 | --- | --- | --- | --- |
 | TBD | TBD | TBD | TBD |
 
-- A clear answer to the objective and a coherent proposed model.
-- The completed table with at least one meaningful scenario; no invented implementation details.
-- An explicit list of assumptions, uncertainties and material decisions.
+**Example:** A minor naming preference is missing but a safety constraint is ambiguous.
 
-#### Open questions
+**Question (ASK-CLARIFY-Q01):** When is a question worth interrupting the user?
 
-| ID | Question | Impact / what it blocks | Classification | Research |
-|---|---|---|---|---|
-| `ASK-CLARIFY-Q01` | When is a question worth interrupting the user? | Assess during exploration | To triage | Create only if deeper investigation is needed |
+**Design / evidence:** _Not submitted yet. Replace with actual findings and the completed table._
 
-#### Research & decisions
+**Review:** _Pending; record independent reviewer and result._
 
-Link evidence, alternatives and rationale; indicate whether a recommendation is proposed or agreed. See [Research Library](LIBRARY) and [Decision Log](DECISIONS).
+## ASK-APPROVAL
 
-#### Review criteria
+**Approval & Authorization**
 
-- [ ] Each required-work section has a clear answer or an explicit unresolved question.
-- [ ] The output table addresses all named fields and the example is understandable.
-- [ ] Boundaries match the parent component, and affected specialists are consulted.
-- [ ] Claims are evidence-backed; unknowns and design choices are marked.
-- [ ] The reviewer is a different person from the owner, and review scope is recorded.
+**Owner:** Tawfik · **Reviewer:** Sasa
 
-#### Jira work & implementation handoff
+**Goal:** Distinguish product clarification from permission-bearing approval.
 
-Track scoped design/research work now in Jira; implementation requires an agreed design slice. Use [Work Package & Jira Template](WAYS#t-jira). No Jira tickets created.
+**Do this:**
+1. Identify approval authority and scope
+2. Describe denial, expiry and revocation
+3. Explore recorded consent and policy conflicts
 
-#### Design changes
-
-Record meaningful revisions here with date, reason and affected decisions; preserve superseded rationale.
-
-#### Decision block
-
-If the originating question blocks a deliverable, record its ID, affected scope, owner, research/evidence link, Jira dependency, decision and unblock criteria in [Open Questions & Design Blockers](QUESTIONS). Do not mark starter questions as confirmed blockers without triage.
-
-#### Review record
-
-| Version | Actual reviewer | Outcome | Changes / evidence |
-|---|---|---|---|
-| v0.1 | TBD | Not reviewed | TBD |
-
-### ASK-APPROVAL
-
-**Approval & Authorization** · **Owner:** SEC · **Contributors:** UX, BE · **Reviewer:** TL · **Status:** Not Started
-
-#### Objective
-
-Distinguish product clarification from permission-bearing approval.
-
-#### Required work & writing guidance
-
-##### 1. Identify approval authority and scope
-
-**Responsible role:** SEC · **Reviewer:** TL
-
-Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
-
-_Working content: TBD._
-
-##### 2. Describe denial, expiry and revocation
-
-**Responsible role:** UX · **Reviewer:** TL
-
-Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
-
-_Working content: TBD._
-
-##### 3. Explore recorded consent and policy conflicts
-
-**Responsible role:** BE · **Reviewer:** TL
-
-Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
-
-_Working content: TBD._
-
-#### Current understanding & proposed design
-
-Write a concise conceptual model in your own words. Include purpose, inputs, outputs, responsibilities, boundaries and what happens when the expected input is missing or invalid. Compare alternatives when the choice matters.
-
-#### Example scenario
-
-**Starter case:** A tool action requires additional permission.
-
-Describe input, expected behavior, result and what happens in a failure or ambiguous variant. This is a design exercise, not an implemented test result.
-
-#### Expected deliverables — output format
-
-Complete the following tailored table as part of this page. Add a diagram or short scenario when it makes the explanation clearer.
+**Submit:** complete this model with a concrete example; add a diagram when useful.
 
 | Request | authority | scope | decision | validity |
 | --- | --- | --- | --- | --- |
 | TBD | TBD | TBD | TBD | TBD |
 
-- A clear answer to the objective and a coherent proposed model.
-- The completed table with at least one meaningful scenario; no invented implementation details.
-- An explicit list of assumptions, uncertainties and material decisions.
+**Example:** A tool action requires additional permission.
 
-#### Open questions
+**Question (ASK-APPROVAL-Q01):** Can user approval override system policy?
 
-| ID | Question | Impact / what it blocks | Classification | Research |
-|---|---|---|---|---|
-| `ASK-APPROVAL-Q01` | Can user approval override system policy? | Assess during exploration | To triage | Create only if deeper investigation is needed |
+**Design / evidence:** _Not submitted yet. Replace with actual findings and the completed table._
 
-#### Research & decisions
+**Review:** _Pending; record independent reviewer and result._
 
-Link evidence, alternatives and rationale; indicate whether a recommendation is proposed or agreed. See [Research Library](LIBRARY) and [Decision Log](DECISIONS).
+## ASK-DECISION
 
-#### Review criteria
+**Decision Context**
 
-- [ ] Each required-work section has a clear answer or an explicit unresolved question.
-- [ ] The output table addresses all named fields and the example is understandable.
-- [ ] Boundaries match the parent component, and affected specialists are consulted.
-- [ ] Claims are evidence-backed; unknowns and design choices are marked.
-- [ ] The reviewer is a different person from the owner, and review scope is recorded.
+**Owner:** Peter · **Reviewer:** Sasa
 
-#### Jira work & implementation handoff
+**Goal:** Define decision context and routing across components.
 
-Track scoped design/research work now in Jira; implementation requires an agreed design slice. Use [Work Package & Jira Template](WAYS#t-jira). No Jira tickets created.
+**Do this:**
+1. Identify alternatives and relevant evidence
+2. Describe response propagation
+3. Prevent untracked or conflicting decisions
 
-#### Design changes
-
-Record meaningful revisions here with date, reason and affected decisions; preserve superseded rationale.
-
-#### Decision block
-
-If the originating question blocks a deliverable, record its ID, affected scope, owner, research/evidence link, Jira dependency, decision and unblock criteria in [Open Questions & Design Blockers](QUESTIONS). Do not mark starter questions as confirmed blockers without triage.
-
-#### Review record
-
-| Version | Actual reviewer | Outcome | Changes / evidence |
-|---|---|---|---|
-| v0.1 | TBD | Not reviewed | TBD |
-
-### ASK-DECISION
-
-**Decision Context** · **Owner:** AI · **Contributors:** BE, UX · **Reviewer:** TL · **Status:** Not Started
-
-#### Objective
-
-Define decision context and routing across components.
-
-#### Required work & writing guidance
-
-##### 1. Identify alternatives and relevant evidence
-
-**Responsible role:** AI · **Reviewer:** TL
-
-Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
-
-_Working content: TBD._
-
-##### 2. Describe response propagation
-
-**Responsible role:** BE · **Reviewer:** TL
-
-Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
-
-_Working content: TBD._
-
-##### 3. Prevent untracked or conflicting decisions
-
-**Responsible role:** UX · **Reviewer:** TL
-
-Explain the current understanding, provide a concrete example or diagram if useful, distinguish evidence from assumptions, and identify what remains unresolved.
-
-_Working content: TBD._
-
-#### Current understanding & proposed design
-
-Write a concise conceptual model in your own words. Include purpose, inputs, outputs, responsibilities, boundaries and what happens when the expected input is missing or invalid. Compare alternatives when the choice matters.
-
-#### Example scenario
-
-**Starter case:** A revised user response changes an earlier plan assumption.
-
-Describe input, expected behavior, result and what happens in a failure or ambiguous variant. This is a design exercise, not an implemented test result.
-
-#### Expected deliverables — output format
-
-Complete the following tailored table as part of this page. Add a diagram or short scenario when it makes the explanation clearer.
+**Submit:** complete this model with a concrete example; add a diagram when useful.
 
 | Decision request | options | evidence | outcome | affected component |
 | --- | --- | --- | --- | --- |
 | TBD | TBD | TBD | TBD | TBD |
 
-- A clear answer to the objective and a coherent proposed model.
-- The completed table with at least one meaningful scenario; no invented implementation details.
-- An explicit list of assumptions, uncertainties and material decisions.
+**Example:** A revised user response changes an earlier plan assumption.
 
-#### Open questions
+**Question (ASK-DECISION-Q01):** How do we preserve which decision a downstream action relied on?
 
-| ID | Question | Impact / what it blocks | Classification | Research |
-|---|---|---|---|---|
-| `ASK-DECISION-Q01` | How do we preserve which decision a downstream action relied on? | Assess during exploration | To triage | Create only if deeper investigation is needed |
+**Design / evidence:** _Not submitted yet. Replace with actual findings and the completed table._
 
-#### Research & decisions
-
-Link evidence, alternatives and rationale; indicate whether a recommendation is proposed or agreed. See [Research Library](LIBRARY) and [Decision Log](DECISIONS).
-
-#### Review criteria
-
-- [ ] Each required-work section has a clear answer or an explicit unresolved question.
-- [ ] The output table addresses all named fields and the example is understandable.
-- [ ] Boundaries match the parent component, and affected specialists are consulted.
-- [ ] Claims are evidence-backed; unknowns and design choices are marked.
-- [ ] The reviewer is a different person from the owner, and review scope is recorded.
-
-#### Jira work & implementation handoff
-
-Track scoped design/research work now in Jira; implementation requires an agreed design slice. Use [Work Package & Jira Template](WAYS#t-jira). No Jira tickets created.
-
-#### Design changes
-
-Record meaningful revisions here with date, reason and affected decisions; preserve superseded rationale.
-
-#### Decision block
-
-If the originating question blocks a deliverable, record its ID, affected scope, owner, research/evidence link, Jira dependency, decision and unblock criteria in [Open Questions & Design Blockers](QUESTIONS). Do not mark starter questions as confirmed blockers without triage.
-
-#### Review record
-
-| Version | Actual reviewer | Outcome | Changes / evidence |
-|---|---|---|---|
-| v0.1 | TBD | Not reviewed | TBD |
-
-## Review record
-
-| Version | Actual reviewer | Outcome | Changes / evidence |
-|---|---|---|---|
-| v0.1 | TBD | Not reviewed | TBD |
+**Review:** _Pending; record independent reviewer and result._

@@ -1,13 +1,7 @@
 # System Models & Diagrams
 
-> **Page ID:** `MODELS` · **Type:** System model index · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
-| Responsibility | Role |
-|---|---|
-| Owner | TL — Technical Lead / Software Architect |
-| Contributors | BE, SEC, DO, UX |
-| Reviewer | AI — AI Engineer & Research Lead |
-| Actual assignment / review | TBD in Jira; confirm different people |
+**Owner:** Sasa · **Reviewer:** Peter
 
 ## Objective
 Keep one canonical location for each diagram; index here rather than duplicating drawings.

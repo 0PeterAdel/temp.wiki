@@ -1,57 +1,47 @@
 # Problem & Vision
 
-> **Page ID:** `VISION` · **Type:** Working page · **Status:** Not Started / proposed scaffold · **Design version:** v0.1
 
-| Responsibility | Role |
-|---|---|
-| Owner | AI — AI Engineer & Research Lead |
-| Contributors | BE, FE |
-| Reviewer | BL — Backend Lead |
-| Actual assignment / review | TBD in Jira; confirm different people |
-
-## How to complete this page
-
-Write in English. Replace prompts with actual findings; keep unresolved questions visible. Use short paragraphs, tables and diagrams only when they improve understanding. Label evidence, assumptions and proposals separately.
+**Owner:** Peter · **Reviewer:** Sasa
 
 ## Problem statement
 
 **Responsible role:** AI · **Reviewer:** BL. Confirm actual assignment in Jira.
 
-**Required work:** Identify observable limitations of current workflows, with examples; avoid universal claims about existing tools.
+**Do this:** Identify observable limitations of current workflows, with examples; avoid universal claims about existing tools.
 
-**Expected output / writing format:** Problem / affected user / observed evidence / impact.
+**Submit:** Problem / affected user / observed evidence / impact.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Vision
 
 **Responsible role:** BE · **Reviewer:** BL. Confirm actual assignment in Jira.
 
-**Required work:** Describe the desired future workflow in user language.
+**Do this:** Describe the desired future workflow in user language.
 
-**Expected output / writing format:** One paragraph plus before-and-after scenario.
+**Submit:** One paragraph plus before-and-after scenario.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Differentiation
 
 **Responsible role:** FE · **Reviewer:** BL. Confirm actual assignment in Jira.
 
-**Required work:** Record candidate differentiators such as controlled execution, evidence and experience; compare only using evidence.
+**Do this:** Record candidate differentiators such as controlled execution, evidence and experience; compare only using evidence.
 
-**Expected output / writing format:** Claim / alternative / evidence required / related research.
+**Submit:** Claim / alternative / evidence required / related research.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Success goals
 
 **Responsible role:** FE · **Reviewer:** BL. Confirm actual assignment in Jira.
 
-**Required work:** Define what would make the project valuable and what would falsify each claim.
+**Do this:** Define what would make the project valuable and what would falsify each claim.
 
-**Expected output / writing format:** Goal / observable indicator / validation link.
+**Submit:** Goal / observable indicator / validation link.
 
-**Working content:** _To be developed by the owner and contributors._
+**Result:** _Not submitted yet._
 
 ## Review checklist
 
@@ -62,7 +52,7 @@ Write in English. Replace prompts with actual findings; keep unresolved question
 
 ## Related pages
 
-[Project](Home#01--project) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
+[Project](Home) · [Architecture Overview](ARCH) · [Open Questions](QUESTIONS) · [Decision Log](DECISIONS)
 
 ## Review record
 

@@ -1,69 +1,39 @@
-# Shift Core v2.0
+**Shift Core**
 
-[Home](Home)
+[Start here](Home) · [Plan](ROADMAP) · [Jira](https://shiftcore-cai.atlassian.net/jira/software/c/projects/CAIR/boards/2/backlog)
 
-**01 — Project**
-- [Project Overview](OVERVIEW)
-- [Problem & Vision](VISION)
-- [Requirements & Scope](SCOPE)
-- [Use Cases & Scenarios](USECASES)
+**Your work**
+- [Peter](TEAM-Peter)
+- [Sasa](TEAM-Sasa)
+- [Tawfik](TEAM-Tawfik)
+- [Abu El Ola](TEAM-Abu-El-Ola)
+- [Sameh](TEAM-Sameh)
+- [Augesta](TEAM-Augesta)
+- [Salsabil](TEAM-Salsabil)
 
-**02 — System Design**
-- [System Architecture](ARCH)
-- [System Workflow](WORKFLOW)
-- [End-to-End Scenarios](SCENARIOS)
-- [System Models & Diagrams](MODELS)
-
-*Runtime Layers*
+**Project design**
+- [Overview](OVERVIEW) · [Scope](SCOPE)
+- [Architecture](ARCH) · [Workflow](WORKFLOW)
+- [Scenarios](SCENARIOS) · [Models](MODELS)
 - [Task Creation](TASK)
 - [Task Analysis](ANALYSIS)
 - [Task Planning](PLAN)
-  - [Dynamic Task Decomposition](PLAN-DECOMPOSITION)
 - [Task Preparation](PREP)
 - [Task Execution](EXEC)
-  - [Execution Model & Boundaries](EXEC-MODEL)
-  - [Agents & Runtime Adapters](EXEC-ADAPTERS)
-  - [Execution Environment](EXEC-ENV)
-  - [Execution State & Control](EXEC-STATE)
 - [Verification & Evaluation](VERIFY)
-  - [Independent Checks](VERIFY-CHECKS)
 - [Repair & Recovery](RECOVERY)
 - [Completion Gate](GATE)
 - [Experience Management](EXP)
-  - [Experience Trust](EXP-TRUST)
-
-*Shared Components*
 - [Ask & Decide](ASK)
 - [Policy, Knowledge & Memory](PKM)
-  - [Retrieval & Context Assembly](PKM-RETRIEVAL)
-
-*Cross-System Design*
 - [Data & Storage](DATA)
 - [Security & Trust](TRUST)
 - [User Experience](UXD)
 - [Infrastructure & Deployment](INFRA)
 
-**03 — Research & Decisions**
-- [Open Questions & Design Blockers](QUESTIONS)
-- [Research Library](LIBRARY)
-- [Architecture Decision Log](DECISIONS)
-
-**04 — Development**
-- [Technical Architecture](TECHARCH)
-- [Technology Stack](STACK)
-- [Repository & Engineering Guide](REPO)
-- [Roadmap & Jira](ROADMAP)
-
-**05 — Testing & Evaluation**
-- [Testing Strategy](TESTSTRAT)
-- [Research Evaluation](RESEVAL)
-- [Results & Evidence](RESULTS)
-
-**06 — Team & Governance**
-- [Roles & Ownership](OWNERSHIP)
-- [Ways of Working & Templates](WAYS)
-- [Meeting Notes](MEETINGS)
-- [Supervisor Feedback](SUPERVISOR)
-
-**07 — Academic**
-- [Graduation Project Book](ACADEMIC)
+**Reference**
+- [Ownership](OWNERSHIP) · [Working rules](WAYS)
+- [Questions](QUESTIONS) · [Research](LIBRARY) · [Decisions](DECISIONS)
+- [Technical architecture](TECHARCH) · [Stack](STACK) · [Repo](REPO)
+- [Testing](TESTSTRAT) · [Evaluation](RESEVAL) · [Evidence](RESULTS)
+- [Book](ACADEMIC) · [Meetings](MEETINGS) · [Supervisor](SUPERVISOR)
